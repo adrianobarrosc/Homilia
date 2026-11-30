@@ -1,5 +1,5 @@
 // Rede primeiro; cópia em cache para uso sem internet.
-const CACHE = "homilia-v2";
+const CACHE = "homilia-v3";
 const BASE = ["./", "index.html", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png", "img/leituras.svg", "img/dsi.svg", "img/viver.svg", "img/capela.svg", "img/ornamento.svg"];
 
 self.addEventListener("install", e => {
@@ -18,6 +18,8 @@ self.addEventListener("fetch", e => {
   const req = e.request;
   if (req.method !== "GET") return;
   const url = new URL(req.url);
+  // Áudios ficam com o navegador (pedidos por partes não combinam com o cache).
+  if (req.headers.has("range") || url.pathname.endsWith(".mp3")) return;
   const chave = url.origin === location.origin ? url.origin + url.pathname : req.url;
   e.respondWith(
     fetch(req)

@@ -1,6 +1,6 @@
 // Rede primeiro; cópia em cache para uso sem internet.
-const CACHE = "homilia-v1";
-const BASE = ["./", "index.html", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png"];
+const CACHE = "homilia-v2";
+const BASE = ["./", "index.html", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png", "img/leituras.svg", "img/dsi.svg", "img/viver.svg", "img/capela.svg", "img/ornamento.svg"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(BASE)).then(() => self.skipWaiting()));

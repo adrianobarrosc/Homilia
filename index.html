@@ -68,6 +68,9 @@ h1{font:600 36px/1.12 "Cormorant Garamond",Georgia,serif;margin:10px 0 12px;lett
 .meta{display:flex;flex-wrap:wrap;gap:8px;margin:0}
 .chip{font:500 12.5px/1 Inter,system-ui,sans-serif;padding:7px 11px;border-radius:999px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.22);display:inline-flex;align-items:center;gap:6px}
 .dot{width:9px;height:9px;border-radius:50%;background:#fff}
+.ilustra{position:absolute;right:max(0px,calc(50% - 360px));bottom:14px;width:min(46vw,280px);aspect-ratio:320/200;color:#fff;opacity:.17;background:currentColor;-webkit-mask:url(img/capela.svg) center/contain no-repeat;mask:url(img/capela.svg) center/contain no-repeat;pointer-events:none}
+header.top .wrap{position:relative;z-index:1}
+header.top{overflow:hidden}
 .hoje-link{display:inline-block;margin:14px 0 0;font:600 14px Inter,system-ui,sans-serif;color:#fff;text-decoration:none;opacity:.95}
 
 /* Conteúdo */
@@ -75,7 +78,11 @@ main{margin-top:-40px;position:relative}
 .cartao{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 20px 10px;margin:0 0 16px;box-shadow:var(--sombra)}
 h2{display:flex;align-items:center;gap:10px;font:600 22px/1.2 "Cormorant Garamond",Georgia,serif;color:var(--cor);margin:0 0 14px}
 @media (prefers-color-scheme: dark){ h2{color:color-mix(in srgb,var(--cor) 45%,#f1e6d6)} }
-h2 .ic{font-size:16px;opacity:.75}
+.ic{flex:none;width:30px;height:30px;background:currentColor;-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
+.ic-leituras{--m:url(img/leituras.svg)} .ic-dsi{--m:url(img/dsi.svg)} .ic-viver{--m:url(img/viver.svg)}
+h2 .ic{padding:0;border-radius:0}
+h2 .selo{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:color-mix(in srgb,var(--cor) 10%,transparent);border:1px solid color-mix(in srgb,var(--cor) 22%,transparent)}
+h2 .selo .ic{width:26px;height:26px}
 .leitura{position:relative;padding:0 0 14px 16px;margin:0 0 14px;border-bottom:1px dashed var(--line)}
 .leitura::before{content:"";position:absolute;left:0;top:5px;bottom:18px;width:3px;border-radius:3px;background:color-mix(in srgb,var(--cor) 35%,transparent)}
 .leitura:last-child{border-bottom:0;margin-bottom:0}
@@ -86,7 +93,7 @@ p{margin:0 0 14px}
 .viver{background:var(--calor);border-color:color-mix(in srgb,var(--cor) 18%,var(--line))}
 .viver p{font-style:italic}
 .aviso{margin:0 0 16px;padding:14px 16px;border-radius:14px;background:var(--calor);border:1px solid var(--line);font:15px/1.55 Inter,system-ui,sans-serif}
-.ornamento{text-align:center;color:var(--muted);opacity:.6;letter-spacing:.6em;margin:6px 0 18px;font-size:13px}
+.ornamento{height:30px;margin:6px auto 18px;max-width:300px;color:var(--muted);opacity:.7;background:currentColor;-webkit-mask:url(img/ornamento.svg) center/contain no-repeat;mask:url(img/ornamento.svg) center/contain no-repeat}
 .fontes{font:13px/1.6 Inter,system-ui,sans-serif;color:var(--muted);padding:0 4px 8px}
 .fontes a{color:inherit}
 .fontes ul{margin:4px 0 0;padding-left:18px}
@@ -113,7 +120,7 @@ footer a{color:inherit}
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap">
+<header class="top"><div class="ilustra" aria-hidden="true"></div><div class="wrap">
   <div class="barra">
     <div class="marca"><img src="icon.svg" alt="">Homilia</div>
     <button class="btn-instalar" id="instalar" hidden>
@@ -183,12 +190,12 @@ function render(d){
   let h="";
   if(d.aviso) h+=`<p class="aviso">${esc(d.aviso)}</p>`;
   if(d.leituras&&d.leituras.length){
-    h+=`<section class="cartao"><h2><span class="ic">✦</span>Leituras do dia</h2>`+d.leituras.map(l=>
+    h+=`<section class="cartao"><h2><span class="selo"><span class="ic ic-leituras"></span></span>Leituras do dia</h2>`+d.leituras.map(l=>
       `<div class="leitura"><div class="tipo">${esc(l.tipo)}</div><div class="ref">${esc(l.ref)}</div><p>${esc(l.resumo)}</p></div>`).join("")+`</section>`;
   }
-  if(d.dsi&&d.dsi.length) h+=`<section class="cartao dsi"><h2><span class="ic">✦</span>À luz da Doutrina Social</h2>${d.dsi.map(p=>`<p>${esc(p)}</p>`).join("")}</section>`;
-  if(d.viver) h+=`<section class="cartao viver"><h2><span class="ic">☼</span>Para viver hoje</h2><p>${esc(d.viver)}</p></section>`;
-  if(h) h+=`<div class="ornamento">✠</div>`;
+  if(d.dsi&&d.dsi.length) h+=`<section class="cartao dsi"><h2><span class="selo"><span class="ic ic-dsi"></span></span>À luz da Doutrina Social</h2>${d.dsi.map(p=>`<p>${esc(p)}</p>`).join("")}</section>`;
+  if(d.viver) h+=`<section class="cartao viver"><h2><span class="selo"><span class="ic ic-viver"></span></span>Para viver hoje</h2><p>${esc(d.viver)}</p></section>`;
+  if(h) h+=`<div class="ornamento" aria-hidden="true"></div>`;
   if(d.fontes&&d.fontes.length) h+=`<div class="fontes">Fontes:<ul>${d.fontes.map(f=>`<li>${f.url?`<a href="${esc(f.url)}" rel="noopener">${esc(f.nome||f.url)}</a>`:esc(f.nome)}</li>`).join("")}</ul></div>`;
   $("conteudo").innerHTML=h||`<div class="cartao"><p class="vazio">Sem conteúdo para este dia.</p></div>`;
 }

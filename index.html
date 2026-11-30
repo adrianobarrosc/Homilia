@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Homilia</title>
+<meta name="description" content="Liturgia diária à luz da Doutrina Social da Igreja">
+<meta name="theme-color" content="#7a1f1f">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Homilia">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;600&display=swap">
+<style>
+:root{
+  --bg:#f7f3ec; --card:#fffdf8; --ink:#2b2520; --muted:#6f655a; --line:#e6ddcf;
+  --cor:#7a1f1f; --cor-suave:#f3e4e1;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#16130f; --card:#1f1b16; --ink:#efe8dd; --muted:#a99d8e; --line:#332d25; --cor-suave:#2c2320; }
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:17px/1.65 Lora,Georgia,serif;-webkit-text-size-adjust:100%;padding-bottom:env(safe-area-inset-bottom)}
+.wrap{max-width:680px;margin:0 auto;padding:0 16px 48px}
+header.top{background:var(--cor);color:#fff;padding:calc(18px + env(safe-area-inset-top)) 16px 22px}
+header.top .wrap{padding-bottom:0}
+.marca{font:600 13px/1 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;opacity:.85;margin:0 0 14px}
+.data{font:600 14px/1.3 Inter,system-ui,sans-serif;opacity:.92;margin:0}
+h1{font:600 28px/1.2 Lora,Georgia,serif;margin:6px 0 8px}
+.meta{font:14px/1.4 Inter,system-ui,sans-serif;opacity:.92;margin:0;display:flex;flex-wrap:wrap;gap:6px 14px}
+.pill{display:inline-flex;align-items:center;gap:6px}
+.dot{width:10px;height:10px;border-radius:50%;background:#fff;box-shadow:0 0 0 2px rgba(255,255,255,.35)}
+.aviso{margin:16px 0 0;padding:12px 14px;border-radius:10px;background:var(--cor-suave);font:15px/1.5 Inter,system-ui,sans-serif}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 8px;margin:16px 0}
+h2{font:600 13px/1 Inter,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--cor);margin:0 0 14px}
+@media (prefers-color-scheme: dark){ h2{filter:brightness(1.6) saturate(.8)} }
+.leitura{padding:0 0 12px;margin:0 0 12px;border-bottom:1px solid var(--line)}
+.leitura:last-child{border-bottom:0;margin-bottom:0}
+.leitura .tipo{font:600 12px/1 Inter,system-ui,sans-serif;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.leitura .ref{font-weight:600;margin:4px 0 2px}
+p{margin:0 0 14px}
+.fontes{font:13px/1.5 Inter,system-ui,sans-serif;color:var(--muted)}
+.fontes a{color:inherit}
+.fontes ul{margin:4px 0 0;padding-left:18px}
+details{font:15px/1.5 Inter,system-ui,sans-serif}
+summary{cursor:pointer;font-weight:600;padding:4px 0 12px}
+.arq{list-style:none;margin:0;padding:0 0 10px}
+.arq a{display:flex;gap:10px;align-items:center;padding:8px 0;color:var(--ink);text-decoration:none;border-top:1px solid var(--line)}
+.arq .dot{flex:none;box-shadow:none}
+.arq small{color:var(--muted);margin-left:auto;white-space:nowrap}
+.hoje-link{display:inline-block;margin:6px 0 0;font:600 14px Inter,system-ui,sans-serif;color:#fff}
+.vazio{padding:40px 0;text-align:center;color:var(--muted);font-family:Inter,system-ui,sans-serif}
+footer{text-align:center;font:12px/1.5 Inter,system-ui,sans-serif;color:var(--muted);margin-top:24px}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <p class="marca">Homilia · Liturgia e DSI</p>
+  <p class="data" id="data">Carregando…</p>
+  <h1 id="celebracao"></h1>
+  <p class="meta" id="meta"></p>
+  <a class="hoje-link" id="voltar" href="./" hidden>← Voltar para hoje</a>
+</div></header>
+
+<main class="wrap" id="conteudo"><p class="vazio">Carregando a liturgia…</p></main>
+
+<div class="wrap">
+  <section><details id="arquivo"><summary>Dias anteriores</summary><ul class="arq" id="lista"></ul></details></section>
+  <footer>Resumo gerado diariamente. Textos litúrgicos integrais na<br><a href="https://liturgiadiaria.edicoescnbb.com.br/">Liturgia Diária da CNBB</a>.</footer>
+</div>
+
+<script>
+const CORES={verde:"#2e6b35",roxo:"#5b2a7a",branco:"#9a7a1c",vermelho:"#9e2424",rosa:"#b8487a",preto:"#3a3a3a"};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm=s=>String(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").split(/[\s(]/)[0];
+const corHex=c=>CORES[norm(c)]||"#7a1f1f";
+
+async function pegar(url){
+  const r=await fetch(url+(url.includes("?")?"&":"?")+"v="+Date.now(),{cache:"no-store"});
+  if(!r.ok) throw new Error(r.status);
+  return r.json();
+}
+
+function aplicarCor(c){
+  const h=corHex(c);
+  document.documentElement.style.setProperty("--cor",h);
+  document.querySelector('meta[name="theme-color"]').setAttribute("content",h);
+}
+
+function render(d){
+  aplicarCor(d.cor);
+  document.title=(d.celebracao||"Liturgia")+" · Homilia";
+  $("data").textContent=d.data_extenso||d.data||"";
+  $("celebracao").textContent=d.celebracao||"Liturgia do dia";
+  const meta=[];
+  if(d.grau) meta.push(`<span>${esc(d.grau)}</span>`);
+  if(d.tempo) meta.push(`<span>${esc(d.tempo)}${d.ano?" · "+esc(d.ano):""}</span>`);
+  if(d.cor) meta.push(`<span class="pill"><span class="dot"></span>${esc(d.cor)}</span>`);
+  $("meta").innerHTML=meta.join("");
+  let h="";
+  if(d.aviso) h+=`<p class="aviso">${esc(d.aviso)}</p>`;
+  if(d.leituras&&d.leituras.length){
+    h+=`<section><h2>Leituras do dia</h2>`+d.leituras.map(l=>
+      `<div class="leitura"><div class="tipo">${esc(l.tipo)}</div><div class="ref">${esc(l.ref)}</div><p>${esc(l.resumo)}</p></div>`).join("")+`</section>`;
+  }
+  if(d.dsi&&d.dsi.length) h+=`<section><h2>À luz da Doutrina Social da Igreja</h2>${d.dsi.map(p=>`<p>${esc(p)}</p>`).join("")}</section>`;
+  if(d.viver) h+=`<section><h2>Para viver hoje</h2><p>${esc(d.viver)}</p></section>`;
+  if(d.fontes&&d.fontes.length) h+=`<div class="fontes">Fontes:<ul>${d.fontes.map(f=>`<li>${f.url?`<a href="${esc(f.url)}" rel="noopener">${esc(f.nome||f.url)}</a>`:esc(f.nome)}</li>`).join("")}</ul></div>`;
+  $("conteudo").innerHTML=h||`<p class="vazio">Sem conteúdo para este dia.</p>`;
+}
+
+async function carregar(){
+  const alvo=(location.hash||"").slice(1);
+  $("voltar").hidden=!alvo;
+  try{
+    const d=await pegar(alvo&&/^\d{4}-\d{2}-\d{2}$/.test(alvo)?`data/dias/${alvo}.json`:"data/hoje.json");
+    render(d);
+  }catch(e){
+    $("data").textContent="";
+    $("celebracao").textContent="Liturgia indisponível";
+    $("conteudo").innerHTML=`<p class="vazio">Não foi possível carregar este dia. Verifique a conexão e tente de novo.</p>`;
+  }
+  scrollTo(0,0);
+}
+
+async function lista(){
+  try{
+    const idx=await pegar("data/indice.json");
+    $("lista").innerHTML=idx.slice(0,60).map(i=>{
+      const [a,m,dd]=i.data.split("-");
+      return `<li><a href="#${esc(i.data)}"><span class="dot" style="background:${corHex(i.cor)}"></span>${esc(i.celebracao||"")}<small>${dd}/${m}/${a}</small></a></li>`;
+    }).join("");
+  }catch(e){ $("lista").innerHTML=`<li class="fontes">Ainda não há dias anteriores.</li>`; }
+}
+
+addEventListener("hashchange",carregar);
+carregar(); lista();
+if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(()=>{});
+</script>
+</body>
+</html>

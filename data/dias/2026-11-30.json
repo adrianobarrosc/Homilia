@@ -1,0 +1,47 @@
+{
+  "data": "2026-11-30",
+  "data_extenso": "Segunda-feira, 30 de novembro de 2026",
+  "tempo": "1ª semana do Advento",
+  "ano": "Ano B",
+  "celebracao": "Santo André, Apóstolo",
+  "grau": "Festa",
+  "cor": "vermelho",
+  "leituras": [
+    {
+      "tipo": "1ª Leitura",
+      "ref": "Rm 10,9-18",
+      "resumo": "Paulo ensina que a salvação vem de crer de coração e professar com a boca que Jesus é Senhor, sem distinção entre judeus e gregos. Para que todos possam crer, alguém precisa ser enviado a anunciar, pois a fé nasce de ouvir a palavra de Cristo."
+    },
+    {
+      "tipo": "Salmo responsorial",
+      "ref": "Sl 18(19A),2-3.4-5",
+      "resumo": "O céu e o firmamento anunciam a glória de Deus, e essa mensagem chega a toda a terra."
+    },
+    {
+      "tipo": "Evangelho",
+      "ref": "Mt 4,18-22",
+      "resumo": "À beira do mar da Galileia, Jesus chama os irmãos Pedro e André, e depois Tiago e João. Eles deixam as redes na hora para segui-lo: \"Segui-me, e eu farei de vós pescadores de homens.\""
+    }
+  ],
+  "dsi": [
+    "Paulo diz que todos têm o mesmo Senhor, sem distinção. Isso fundamenta a igual dignidade de toda pessoa humana, tema central da Gaudium et Spes e do Compêndio da DSI. O Evangelho mostra Jesus chamando trabalhadores no meio do serviço diário: o chamado de Deus alcança o trabalho e não o despreza, reflexo da dignidade do trabalho que a Igreja defende desde a Rerum Novarum.",
+    "André é o apóstolo que encontra Cristo e logo leva o irmão até Ele. Isso traduz a solidariedade e a fraternidade de Fratelli Tutti: a fé verdadeira não se fecha em si mesma e cria pontes. No Advento, esperar o Senhor significa preparar o caminho trabalhando pelo bem comum."
+  ],
+  "viver": "Seja \"enviado\", como pede Paulo: explique com clareza a um cidadão ou colega um procedimento que ele não entende — linguagem acessível no serviço público também é anúncio e respeito à dignidade. Em casa, aproxime alguém da família de algo bom, como André fez com Pedro.",
+  "fontes": [
+    {
+      "nome": "Canção Nova — Liturgia Diária",
+      "url": "https://liturgia.cancaonova.com/pb/liturgia/santo-andre-apostolo-festa-segunda-feira/"
+    },
+    {
+      "nome": "Paróquia de Capoeiras",
+      "url": "https://www.paroquiadecapoeiras.org.br/post/liturgia-diaria-30-de-novembro-2026"
+    },
+    {
+      "nome": "Liturgia Diária — CNBB",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br/"
+    }
+  ],
+  "gerado_em": "2026-11-30T09:10:00-03:00",
+  "aviso": ""
+}

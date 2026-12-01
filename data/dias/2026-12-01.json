@@ -1,0 +1,53 @@
+{
+  "data": "2026-12-01",
+  "data_extenso": "Terça-feira, 1 de dezembro de 2026",
+  "tempo": "1ª semana do Advento",
+  "ano": "Ano B",
+  "celebracao": "Terça-feira da 1ª semana do Advento",
+  "grau": "Féria",
+  "cor": "roxo",
+  "leituras": [
+    {
+      "tipo": "1ª Leitura",
+      "ref": "Is 11,1-10",
+      "resumo": "Isaías anuncia um rebento que brota do tronco de Jessé, sobre quem repousa o Espírito do Senhor com seus dons. Ele não julga pelas aparências, faz justiça aos pobres e humildes e inaugura uma paz em que até animais inimigos convivem, e as nações o buscarão como sinal."
+    },
+    {
+      "tipo": "Salmo responsorial",
+      "ref": "Sl 71(72),1-2.7-8.12-13.17",
+      "resumo": "O salmo pede para o rei a justiça de Deus: em seus dias florescerão a justiça e a paz, e ele libertará o pobre e o indefeso que ninguém socorre."
+    },
+    {
+      "tipo": "Evangelho",
+      "ref": "Lc 10,21-24",
+      "resumo": "Jesus exulta no Espírito Santo e louva o Pai por revelar aos pequeninos o que ficou escondido aos sábios e entendidos. Depois declara felizes os discípulos, que veem e ouvem o que muitos profetas e reis desejaram ver e não viram."
+    }
+  ],
+  "dsi": [
+    "O Messias anunciado por Isaías tem um programa claro: julgar com justiça e defender os humildes da terra, sem decidir pelas aparências ou por ouvir dizer. O salmo repete a mesma promessa: o rei justo liberta o pobre que ninguém ajuda. É a raiz bíblica da opção preferencial pelos pobres, que o Compêndio da Doutrina Social da Igreja apresenta como forma especial de primado no exercício da caridade, e da ligação entre justiça e paz que a Gaudium et Spes resume ao dizer que a paz é obra da justiça.",
+    "No Evangelho, Jesus se alegra porque o Pai se revela aos pequenos. A dignidade da pessoa não depende de títulos, saber ou poder; ninguém é descartável, como insiste a Fratelli Tutti. A visão de Isaías, em que lobo e cordeiro vivem juntos, também lembra que a paz verdadeira reconcilia toda a criação, horizonte do cuidado da casa comum proposto pela Laudato Si'."
+  ],
+  "viver": "Hoje, antes de decidir ou opinar sobre alguém, procure ouvir a outra parte e conhecer os fatos, sem julgar pelas aparências. No trabalho e no serviço público, dê atenção especial ao processo ou ao pedido de quem tem menos voz para cobrar. Em casa, separe um momento simples de gratidão, como Jesus, pelas coisas que Deus mostra no cotidiano.",
+  "fontes": [
+    {
+      "nome": "Canção Nova – Liturgia Diária",
+      "url": "https://liturgia.cancaonova.com/pb/"
+    },
+    {
+      "nome": "A12 – Deus Conosco",
+      "url": "https://a12.com/deusconosco/2026-12-01/"
+    },
+    {
+      "nome": "Arautos do Evangelho – Liturgia Diária",
+      "url": "https://www.arautos.org/liturgia-diaria?date=2026-12-01"
+    },
+    {
+      "nome": "Liturgia Diária – CNBB",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br/"
+    }
+  ],
+  "aviso": "",
+  "gerado_em": "2026-12-01T05:55:00-03:00",
+  "audio": "audio/2026-12-01.mp3",
+  "audio_duracao": "2:42"
+}

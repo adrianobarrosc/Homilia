@@ -1,1 +1,12 @@
-[{"data":"2026-11-30","celebracao":"Santo André, Apóstolo","cor":"vermelho"}]
+[
+  {
+    "data": "2026-12-01",
+    "celebracao": "Terça-feira da 1ª semana do Advento",
+    "cor": "roxo"
+  },
+  {
+    "data": "2026-11-30",
+    "celebracao": "Santo André, Apóstolo",
+    "cor": "vermelho"
+  }
+]

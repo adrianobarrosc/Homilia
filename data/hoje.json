@@ -1,53 +1,49 @@
 {
-  "data": "2026-12-01",
-  "data_extenso": "Terça-feira, 1 de dezembro de 2026",
+  "data": "2026-12-02",
+  "data_extenso": "Quarta-feira, 2 de dezembro de 2026",
   "tempo": "1ª semana do Advento",
   "ano": "Ano B",
-  "celebracao": "Terça-feira da 1ª semana do Advento",
+  "celebracao": "Quarta-feira da 1ª semana do Advento",
   "grau": "Féria",
   "cor": "roxo",
   "leituras": [
     {
       "tipo": "1ª Leitura",
-      "ref": "Is 11,1-10",
-      "resumo": "Isaías anuncia um rebento que brota do tronco de Jessé, sobre quem repousa o Espírito do Senhor com seus dons. Ele não julga pelas aparências, faz justiça aos pobres e humildes e inaugura uma paz em que até animais inimigos convivem, e as nações o buscarão como sinal."
+      "ref": "Is 25,6-10a",
+      "resumo": "Sobre o monte, o Senhor prepara para todos os povos um banquete de alimentos fartos e vinhos finos. Ele retira o véu de luto que cobre as nações, elimina a morte para sempre e enxuga as lágrimas de todos os rostos."
     },
     {
       "tipo": "Salmo responsorial",
-      "ref": "Sl 71(72),1-2.7-8.12-13.17",
-      "resumo": "O salmo pede para o rei a justiça de Deus: em seus dias florescerão a justiça e a paz, e ele libertará o pobre e o indefeso que ninguém socorre."
+      "ref": "Sl 22(23),1-3a.3b-4.5.6",
+      "resumo": "O Senhor é o pastor que nada deixa faltar: conduz a águas tranquilas, protege no vale escuro e prepara a mesa para os seus."
     },
     {
       "tipo": "Evangelho",
-      "ref": "Lc 10,21-24",
-      "resumo": "Jesus exulta no Espírito Santo e louva o Pai por revelar aos pequeninos o que ficou escondido aos sábios e entendidos. Depois declara felizes os discípulos, que veem e ouvem o que muitos profetas e reis desejaram ver e não viram."
+      "ref": "Mt 15,29-37",
+      "resumo": "Junto ao mar da Galileia, Jesus cura coxos, cegos, aleijados e mudos que as multidões lhe trazem. Compadecido do povo que estava há três dias sem comer, multiplica sete pães e alguns peixinhos, e ainda sobram sete cestos."
     }
   ],
   "dsi": [
-    "O Messias anunciado por Isaías tem um programa claro: julgar com justiça e defender os humildes da terra, sem decidir pelas aparências ou por ouvir dizer. O salmo repete a mesma promessa: o rei justo liberta o pobre que ninguém ajuda. É a raiz bíblica da opção preferencial pelos pobres, que o Compêndio da Doutrina Social da Igreja apresenta como forma especial de primado no exercício da caridade, e da ligação entre justiça e paz que a Gaudium et Spes resume ao dizer que a paz é obra da justiça.",
-    "No Evangelho, Jesus se alegra porque o Pai se revela aos pequenos. A dignidade da pessoa não depende de títulos, saber ou poder; ninguém é descartável, como insiste a Fratelli Tutti. A visão de Isaías, em que lobo e cordeiro vivem juntos, também lembra que a paz verdadeira reconcilia toda a criação, horizonte do cuidado da casa comum proposto pela Laudato Si'."
+    "Isaías e o Evangelho falam da mesma mesa: o banquete de Deus é para todos os povos, e Jesus não despede a multidão com fome. Ele vê a necessidade concreta e age. É o que a Doutrina Social da Igreja chama de destinação universal dos bens: a criação foi dada a todos, e o direito de cada pessoa ao necessário vem antes de qualquer interesse particular, como ensinam a Gaudium et Spes e, mais recentemente, a Fratelli Tutti.",
+    "O método de Jesus também ensina: ele pede aos discípulos o pouco que têm, abençoa e reparte, e o pouco se torna suficiente. É a lógica da solidariedade e da participação, em que cada um põe o que tem a serviço do bem comum, com a primeira atenção voltada aos mais feridos, doentes e famintos. Eis a opção preferencial pelos pobres vivida no gesto."
   ],
-  "viver": "Hoje, antes de decidir ou opinar sobre alguém, procure ouvir a outra parte e conhecer os fatos, sem julgar pelas aparências. No trabalho e no serviço público, dê atenção especial ao processo ou ao pedido de quem tem menos voz para cobrar. Em casa, separe um momento simples de gratidão, como Jesus, pelas coisas que Deus mostra no cotidiano.",
+  "viver": "Olhe ao redor com os olhos de Jesus: quem está com fome de pão, de atenção ou de justiça? Em casa, faça da refeição um momento de partilha e escuta. No trabalho, e especialmente no serviço público, trate cada demanda como a de uma pessoa concreta, não como um número na fila. Se puder, doe um alimento para a campanha de Natal da sua comunidade.",
   "fontes": [
     {
-      "nome": "Canção Nova – Liturgia Diária",
-      "url": "https://liturgia.cancaonova.com/pb/"
+      "nome": "Universalis (calendário e cor litúrgica)",
+      "url": "https://www.universalis.com/20261202/today.htm"
     },
     {
-      "nome": "A12 – Deus Conosco",
-      "url": "https://a12.com/deusconosco/2026-12-01/"
+      "nome": "Catholic Readings (referências das leituras)",
+      "url": "https://catholicreadings.org/0212202-6/"
     },
     {
-      "nome": "Arautos do Evangelho – Liturgia Diária",
-      "url": "https://www.arautos.org/liturgia-diaria?date=2026-12-01"
-    },
-    {
-      "nome": "Liturgia Diária – CNBB",
+      "nome": "Liturgia Diária – Edições CNBB",
       "url": "https://liturgiadiaria.edicoescnbb.com.br/"
     }
   ],
-  "aviso": "",
-  "gerado_em": "2026-12-01T05:55:00-03:00",
-  "audio": "audio/2026-12-01.mp3",
-  "audio_duracao": "2:42"
+  "aviso": "A página da CNBB não pôde ser lida automaticamente hoje; dados conferidos em duas outras fontes.",
+  "gerado_em": "2026-12-02T04:48:21-03:00",
+  "audio": "audio/2026-12-02.mp3",
+  "audio_duracao": "3:11"
 }

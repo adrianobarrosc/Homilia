@@ -1,0 +1,53 @@
+{
+  "data": "2026-12-04",
+  "data_extenso": "Sexta-feira, 4 de dezembro de 2026",
+  "tempo": "1ª semana do Advento",
+  "ano": "Ano B",
+  "celebracao": "Sexta-feira da 1ª semana do Advento",
+  "grau": "Féria",
+  "cor": "roxo",
+  "leituras": [
+    {
+      "tipo": "1ª Leitura",
+      "ref": "Is 29,17-24",
+      "resumo": "Isaías anuncia um tempo novo: os surdos ouvirão, os cegos verão e os humildes se alegrarão no Senhor. Os tiranos e os que enganam o justo no tribunal não terão a última palavra."
+    },
+    {
+      "tipo": "Salmo responsorial",
+      "ref": "Sl 26(27),1.4.13-14",
+      "resumo": "Confiança serena: o Senhor é luz e salvação; quem espera nele vê a bondade de Deus na terra dos vivos."
+    },
+    {
+      "tipo": "Evangelho",
+      "ref": "Mt 9,27-31",
+      "resumo": "Dois cegos seguem Jesus clamando por compaixão. Ele pergunta se creem, toca seus olhos e diz: \"Faça-se conforme a vossa fé\". Os dois passam a ver e espalham a notícia."
+    }
+  ],
+  "dsi": [
+    "Os cegos do Evangelho viviam à margem, dependentes da esmola. Jesus para, escuta, pergunta e devolve a eles não só a visão, mas o lugar na comunidade. Isaías mostra Deus do lado dos humildes e contra a fraude que prejudica o pobre. Eis a raiz da dignidade da pessoa humana e da opção preferencial pelos pobres: o bem comum se mede pelo modo como tratamos quem a sociedade costuma não ver.",
+    "Na Fratelli Tutti, o Papa Francisco retoma a parábola do bom samaritano: não se pode passar ao largo de quem está caído à beira da estrada. O Compêndio da Doutrina Social da Igreja ensina que a caridade exige a justiça. Pedir a Deus que abra nossos olhos é também pedir para enxergar as necessidades concretas do próximo e agir com solidariedade."
+  ],
+  "viver": "Peça a graça de ver melhor. Em casa, repare em alguém da família que anda cansado ou calado e ofereça escuta. No trabalho, e especialmente no serviço público, trate cada pessoa atendida pelo nome, com paciência, e recuse qualquer atalho que prejudique quem tem menos voz. Um gesto concreto de atenção já é Advento.",
+  "fontes": [
+    {
+      "nome": "Arautos do Evangelho – Liturgia Diária",
+      "url": "https://www.arautos.org/liturgia-diaria"
+    },
+    {
+      "nome": "Sagrada Liturgia – Liturgia do Dia",
+      "url": "https://sagradaliturgia.com.br/liturgia_diaria.php?date=2026-12-04"
+    },
+    {
+      "nome": "Mundo dos Católicos – Liturgia Diária",
+      "url": "https://www.mundodoscatolicos.com.br/liturgia-diaria/1a-semana-do-advento-sexta-feira-04-12-2026/"
+    },
+    {
+      "nome": "Liturgia Diária – Edições CNBB",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br/"
+    }
+  ],
+  "aviso": "Memória facultativa de São João Damasceno, presbítero e doutor da Igreja.",
+  "gerado_em": "2026-12-04T04:48:21-03:00",
+  "audio": "audio/2026-12-04.mp3",
+  "audio_duracao": "2:39"
+}

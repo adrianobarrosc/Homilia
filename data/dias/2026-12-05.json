@@ -1,0 +1,49 @@
+{
+  "data": "2026-12-05",
+  "data_extenso": "Sábado, 5 de dezembro de 2026",
+  "tempo": "1ª semana do Advento",
+  "ano": "Ano B",
+  "celebracao": "Sábado da 1ª semana do Advento",
+  "grau": "Féria",
+  "cor": "roxo",
+  "leituras": [
+    {
+      "tipo": "1ª Leitura",
+      "ref": "Is 30,19-21.23-26",
+      "resumo": "Isaías consola o povo de Jerusalém: Deus ouvirá seu clamor e o guiará como um mestre. Promete chuva, colheita farta e a cura das feridas do seu povo."
+    },
+    {
+      "tipo": "Salmo responsorial",
+      "ref": "Sl 146(147A),1-2.3-4.5-6",
+      "resumo": "Louvor ao Senhor que reconstrói, reúne os dispersos, consola os corações feridos e sustenta os humildes. Felizes os que esperam nele."
+    },
+    {
+      "tipo": "Evangelho",
+      "ref": "Mt 9,35–10,1.6-8",
+      "resumo": "Jesus percorre cidades ensinando e curando e se compadece das multidões, cansadas como ovelhas sem pastor. Pede orações por trabalhadores para a colheita e envia os Doze com a ordem: \"De graça recebestes, de graça dai\"."
+    }
+  ],
+  "dsi": [
+    "O olhar de Jesus sobre a multidão revela que cada pessoa tem rosto e dignidade que vêm de Deus. Sua compaixão não fica no sentimento: torna-se missão, serviço e cuidado concreto. É a solidariedade, que o Magistério descreve como a determinação firme e perseverante de empenhar-se pelo bem comum. A promessa de Isaías, de pão e terra fecunda, recorda a destinação universal dos bens: os frutos da criação são para todos.",
+    "O \"de graça dai\" ilumina o trabalho e o serviço público. Dons, formação e autoridade são recebidos para servir, sobretudo os pobres e esquecidos, os que estão como ovelhas sem pastor. Na Fratelli Tutti, o Papa Francisco nos convida a agir como o bom samaritano, que para diante de quem está caído; o Compêndio da Doutrina Social da Igreja recorda que a opção preferencial pelos pobres é expressão da caridade cristã."
+  ],
+  "viver": "Olhe com atenção para alguém cansado ou abatido ao seu redor, em casa ou no trabalho, e ofereça um gesto gratuito, sem esperar retorno: uma escuta, uma ajuda, um encaminhamento bem feito. Se você atende o público, trate cada caso como uma pessoa, não como um processo. E reze hoje pelas vocações, para que não faltem trabalhadores na messe.",
+  "fontes": [
+    {
+      "nome": "Arautos do Evangelho – Liturgia Diária",
+      "url": "https://www.arautos.org/liturgia-diaria?date=2026-12-05"
+    },
+    {
+      "nome": "Mundo dos Católicos – Liturgia Diária",
+      "url": "https://www.mundodoscatolicos.com.br/liturgia-diaria/1a-semana-do-advento-sabado-05-12-2026/"
+    },
+    {
+      "nome": "Liturgia Diária – Edições CNBB",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br/"
+    }
+  ],
+  "aviso": "",
+  "gerado_em": "2026-12-05T04:48:49-03:00",
+  "audio": "audio/2026-12-05.mp3",
+  "audio_duracao": "2:59"
+}

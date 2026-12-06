@@ -1,0 +1,54 @@
+{
+  "data": "2026-12-06",
+  "data_extenso": "Domingo, 6 de dezembro de 2026",
+  "tempo": "2ª semana do Advento",
+  "ano": "Ano B",
+  "celebracao": "2º Domingo do Advento",
+  "grau": "Domingo",
+  "cor": "roxo",
+  "leituras": [
+    {
+      "tipo": "1ª Leitura",
+      "ref": "Is 40,1-5.9-11",
+      "resumo": "Deus manda consolar o seu povo: uma voz pede que se abra no deserto um caminho para o Senhor. Ele vem com poder, mas como pastor que reúne o rebanho e carrega os cordeiros no colo."
+    },
+    {
+      "tipo": "Salmo responsorial",
+      "ref": "Sl 84(85),9ab-10.11-12.13-14",
+      "resumo": "O salmista anuncia a paz que Deus promete: amor e verdade se encontram, justiça e paz se abraçam, e a terra dá o seu fruto."
+    },
+    {
+      "tipo": "2ª Leitura",
+      "ref": "2Pd 3,8-14",
+      "resumo": "Deus não tarda: sua aparente demora é paciência, para que todos tenham tempo de se converter. Esperamos novos céus e nova terra, onde habita a justiça, vivendo em santidade e paz."
+    },
+    {
+      "tipo": "Evangelho",
+      "ref": "Mc 1,1-8",
+      "resumo": "Começa a boa notícia de Jesus. João Batista, com vida austera no deserto, chama à conversão e aponta para Aquele que vem depois dele: \"Ele vos batizará com o Espírito Santo\"."
+    }
+  ],
+  "dsi": [
+    "Preparar o caminho do Senhor tem consequências concretas. Aterrar vales e aplainar montes é também encurtar as distâncias entre as pessoas e corrigir desigualdades que ferem a dignidade humana. A esperança de uma terra onde habita a justiça mostra que a fé não se fecha na vida privada: torna-se compromisso com o bem comum. A Gaudium et Spes abre lembrando que as alegrias e angústias das pessoas de hoje, sobretudo dos pobres, são também as dos discípulos de Cristo.",
+    "A sobriedade de João Batista fala ao nosso tempo de consumo acelerado. Na Laudato Si', o Papa Francisco propõe um estilo de vida mais simples, que cuida da casa comum e não descarta ninguém. E a paciência de Deus, de que fala Pedro, ensina a perseverar no serviço e na construção da justiça e da paz, mesmo quando os frutos demoram."
+  ],
+  "viver": "Escolha hoje um vale para aterrar e um monte para aplainar. Em casa, procure alguém com quem a relação esfriou e dê o primeiro passo de reconciliação. No trabalho e no serviço público, identifique uma barreira que pesa sobre quem mais precisa (uma fila, uma exigência inútil, uma informação confusa) e faça o que estiver ao seu alcance para removê-la. Neste Advento, simplifique: menos consumo, mais partilha.",
+  "fontes": [
+    {
+      "nome": "Homilias.com.br – Liturgia Diária 06/12/2026",
+      "url": "https://homilias.com.br/liturgia-diaria-missa-de-06-12-26-domingo-mc-11-8/"
+    },
+    {
+      "nome": "Saint Mary's Press – Liturgical Calendar, 6/12/2026",
+      "url": "https://www.smp.org/resourcecenter/calendar/day/2026/12/6/"
+    },
+    {
+      "nome": "Liturgia Diária – Edições CNBB",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br/"
+    }
+  ],
+  "aviso": "",
+  "gerado_em": "2026-12-06T04:49:02-03:00",
+  "audio": "audio/2026-12-06.mp3",
+  "audio_duracao": "2:50"
+}

@@ -1,0 +1,49 @@
+{
+  "data": "2026-12-09",
+  "data_extenso": "Quarta-feira, 9 de dezembro de 2026",
+  "tempo": "2ª semana do Advento",
+  "ano": "Ano B",
+  "celebracao": "Quarta-feira da 2ª semana do Advento",
+  "grau": "Féria",
+  "cor": "roxo",
+  "leituras": [
+    {
+      "tipo": "1ª Leitura",
+      "ref": "Is 40,25-31",
+      "resumo": "Deus é incomparável: o Criador não se cansa nem desanima e dá força a quem está esgotado. Quem espera no Senhor renova o vigor, como a águia que levanta voo."
+    },
+    {
+      "tipo": "Salmo responsorial",
+      "ref": "Sl 102(103),1-2.3-4.8.10",
+      "resumo": "Convite a bendizer o Senhor, que perdoa as culpas, cura as feridas e é cheio de compaixão e misericórdia."
+    },
+    {
+      "tipo": "Evangelho",
+      "ref": "Mt 11,28-30",
+      "resumo": "Jesus chama a si os cansados e sobrecarregados e promete alívio: \"o meu jugo é suave e o meu fardo é leve\". Ele se apresenta manso e humilde de coração."
+    }
+  ],
+  "dsi": [
+    "O Deus que não se cansa é o Deus que se aproxima de quem está exausto. Isso revela a dignidade de toda pessoa humana: ninguém é descartável por estar fraco, doente ou improdutivo. Muitos hoje carregam fardos pesados — jornadas extenuantes, precariedade, falta de descanso, famílias sem rede de apoio. A Igreja ensina que o trabalho é para a pessoa, e não a pessoa para o trabalho (Laborem Exercens), e que o descanso também integra a dignidade humana (Compêndio da Doutrina Social da Igreja).",
+    "Comentando este Evangelho, o Papa Francisco lembrou que o jugo de Cristo é a lei do amor fraterno: aceitá-lo é ajudar a carregar o peso dos outros. Essa é a solidariedade, \"a determinação firme e perseverante de se empenhar pelo bem comum\" (Sollicitudo Rei Socialis, 38), que se traduz na opção preferencial pelos pobres — olhar primeiro para os mais cansados e esquecidos — e em estruturas sociais que aliviem, em vez de acrescentar, fardos sobre os mais frágeis."
+  ],
+  "viver": "Identifique hoje alguém perto de você que carrega um peso grande demais. Em casa, divida uma tarefa ou ofereça uma escuta sem pressa. No trabalho e no serviço público, atenda cada pessoa com mansidão, simplifique procedimentos onde puder e não transforme regras em fardos desnecessários para o cidadão. E reserve alguns minutos de silêncio para entregar a Deus o seu próprio cansaço.",
+  "fontes": [
+    {
+      "nome": "Vatican News — Palavra do dia (09/12/2026)",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/09.html"
+    },
+    {
+      "nome": "Arautos do Evangelho — Liturgia Diária 09/12/2026",
+      "url": "https://www.arautos.org/liturgia-diaria"
+    },
+    {
+      "nome": "Liturgia Diária — CNBB",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br/"
+    }
+  ],
+  "aviso": "A página da CNBB não pôde ser lida automaticamente hoje; dados conferidos em Vatican News e Arautos do Evangelho, que coincidem.",
+  "gerado_em": "2026-12-09T04:48:27-03:00",
+  "audio": "audio/2026-12-09.mp3",
+  "audio_duracao": "2:34"
+}

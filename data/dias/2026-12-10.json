@@ -1,0 +1,49 @@
+{
+  "data": "2026-12-10",
+  "data_extenso": "Quinta-feira, 10 de dezembro de 2026",
+  "tempo": "2ª semana do Advento",
+  "ano": "Ano B",
+  "celebracao": "Quinta-feira da 2ª semana do Advento",
+  "grau": "Féria",
+  "cor": "roxo",
+  "leituras": [
+    {
+      "tipo": "1ª Leitura",
+      "ref": "Is 41,13-20",
+      "resumo": "Deus segura a mão de seu povo pequeno e frágil e lhe diz que não tema. Promete rios em lugares áridos e árvores no deserto, para que todos reconheçam a obra do Senhor."
+    },
+    {
+      "tipo": "Salmo responsorial",
+      "ref": "Sl 144(145)",
+      "resumo": "Louvor ao Senhor, que é bom para com todos, cheio de compaixão, e cujo reino permanece para sempre."
+    },
+    {
+      "tipo": "Evangelho",
+      "ref": "Mt 11,11-15",
+      "resumo": "Jesus exalta João Batista como o maior entre os nascidos de mulher, mas afirma que o menor no Reino é maior do que ele; João é o Elias que devia vir. \"Quem tem ouvidos, ouça.\""
+    }
+  ],
+  "dsi": [
+    "A promessa de água no deserto revela um Deus que olha primeiro para quem tem sede: os pobres e necessitados que buscam água e não encontram estão no centro do seu cuidado. Isso ilumina a opção preferencial pelos pobres e a destinação universal dos bens — a água, a terra e os frutos da criação são dados por Deus para todos. Na Laudato Si', o Papa Francisco recorda que o acesso à água potável é um direito humano essencial, ligado à dignidade de cada pessoa e ao cuidado da casa comum.",
+    "O Evangelho apresenta outra medida de grandeza: no Reino, ser grande não depende de poder ou prestígio, mas de acolher o dom de Deus com humildade. É a lógica do bem comum e da dignidade da pessoa humana (Compêndio da Doutrina Social da Igreja): cada um vale pelo que é, não pela posição que ocupa, e a sociedade se mede pelo modo como trata os menores."
+  ],
+  "viver": "Pergunte-se onde há deserto perto de você: alguém sozinho em casa, um colega sobrecarregado, um cidadão à espera de resposta. Leve um pouco de água a esse lugar — uma visita, uma escuta, um atendimento feito com cuidado. No serviço público, trate cada processo como o de alguém que tem sede. E cuide da água que você usa: ela é de todos.",
+  "fontes": [
+    {
+      "nome": "Vatican News — Palavra do dia (10/12/2026)",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/10.html"
+    },
+    {
+      "nome": "Mundo dos Católicos — Liturgia Diária 10/12/2026",
+      "url": "https://www.mundodoscatolicos.com.br/liturgia-diaria/2a-semana-do-advento-quinta-feira-10-12-2026/"
+    },
+    {
+      "nome": "Liturgia Diária — CNBB",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br/"
+    }
+  ],
+  "aviso": "A página da CNBB não pôde ser lida automaticamente hoje; dados conferidos em Vatican News e Mundo dos Católicos, que coincidem. No Calendário Romano Geral, hoje é também memória facultativa de Nossa Senhora de Loreto.",
+  "gerado_em": "2026-12-10T04:48:59-03:00",
+  "audio": "audio/2026-12-10.mp3",
+  "audio_duracao": "2:23"
+}

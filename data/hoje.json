@@ -1,49 +1,49 @@
 {
-  "data": "2026-12-09",
-  "data_extenso": "Quarta-feira, 9 de dezembro de 2026",
+  "data": "2026-12-10",
+  "data_extenso": "Quinta-feira, 10 de dezembro de 2026",
   "tempo": "2ª semana do Advento",
   "ano": "Ano B",
-  "celebracao": "Quarta-feira da 2ª semana do Advento",
+  "celebracao": "Quinta-feira da 2ª semana do Advento",
   "grau": "Féria",
   "cor": "roxo",
   "leituras": [
     {
       "tipo": "1ª Leitura",
-      "ref": "Is 40,25-31",
-      "resumo": "Deus é incomparável: o Criador não se cansa nem desanima e dá força a quem está esgotado. Quem espera no Senhor renova o vigor, como a águia que levanta voo."
+      "ref": "Is 41,13-20",
+      "resumo": "Deus segura a mão de seu povo pequeno e frágil e lhe diz que não tema. Promete rios em lugares áridos e árvores no deserto, para que todos reconheçam a obra do Senhor."
     },
     {
       "tipo": "Salmo responsorial",
-      "ref": "Sl 102(103),1-2.3-4.8.10",
-      "resumo": "Convite a bendizer o Senhor, que perdoa as culpas, cura as feridas e é cheio de compaixão e misericórdia."
+      "ref": "Sl 144(145)",
+      "resumo": "Louvor ao Senhor, que é bom para com todos, cheio de compaixão, e cujo reino permanece para sempre."
     },
     {
       "tipo": "Evangelho",
-      "ref": "Mt 11,28-30",
-      "resumo": "Jesus chama a si os cansados e sobrecarregados e promete alívio: \"o meu jugo é suave e o meu fardo é leve\". Ele se apresenta manso e humilde de coração."
+      "ref": "Mt 11,11-15",
+      "resumo": "Jesus exalta João Batista como o maior entre os nascidos de mulher, mas afirma que o menor no Reino é maior do que ele; João é o Elias que devia vir. \"Quem tem ouvidos, ouça.\""
     }
   ],
   "dsi": [
-    "O Deus que não se cansa é o Deus que se aproxima de quem está exausto. Isso revela a dignidade de toda pessoa humana: ninguém é descartável por estar fraco, doente ou improdutivo. Muitos hoje carregam fardos pesados — jornadas extenuantes, precariedade, falta de descanso, famílias sem rede de apoio. A Igreja ensina que o trabalho é para a pessoa, e não a pessoa para o trabalho (Laborem Exercens), e que o descanso também integra a dignidade humana (Compêndio da Doutrina Social da Igreja).",
-    "Comentando este Evangelho, o Papa Francisco lembrou que o jugo de Cristo é a lei do amor fraterno: aceitá-lo é ajudar a carregar o peso dos outros. Essa é a solidariedade, \"a determinação firme e perseverante de se empenhar pelo bem comum\" (Sollicitudo Rei Socialis, 38), que se traduz na opção preferencial pelos pobres — olhar primeiro para os mais cansados e esquecidos — e em estruturas sociais que aliviem, em vez de acrescentar, fardos sobre os mais frágeis."
+    "A promessa de água no deserto revela um Deus que olha primeiro para quem tem sede: os pobres e necessitados que buscam água e não encontram estão no centro do seu cuidado. Isso ilumina a opção preferencial pelos pobres e a destinação universal dos bens — a água, a terra e os frutos da criação são dados por Deus para todos. Na Laudato Si', o Papa Francisco recorda que o acesso à água potável é um direito humano essencial, ligado à dignidade de cada pessoa e ao cuidado da casa comum.",
+    "O Evangelho apresenta outra medida de grandeza: no Reino, ser grande não depende de poder ou prestígio, mas de acolher o dom de Deus com humildade. É a lógica do bem comum e da dignidade da pessoa humana (Compêndio da Doutrina Social da Igreja): cada um vale pelo que é, não pela posição que ocupa, e a sociedade se mede pelo modo como trata os menores."
   ],
-  "viver": "Identifique hoje alguém perto de você que carrega um peso grande demais. Em casa, divida uma tarefa ou ofereça uma escuta sem pressa. No trabalho e no serviço público, atenda cada pessoa com mansidão, simplifique procedimentos onde puder e não transforme regras em fardos desnecessários para o cidadão. E reserve alguns minutos de silêncio para entregar a Deus o seu próprio cansaço.",
+  "viver": "Pergunte-se onde há deserto perto de você: alguém sozinho em casa, um colega sobrecarregado, um cidadão à espera de resposta. Leve um pouco de água a esse lugar — uma visita, uma escuta, um atendimento feito com cuidado. No serviço público, trate cada processo como o de alguém que tem sede. E cuide da água que você usa: ela é de todos.",
   "fontes": [
     {
-      "nome": "Vatican News — Palavra do dia (09/12/2026)",
-      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/09.html"
+      "nome": "Vatican News — Palavra do dia (10/12/2026)",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/10.html"
     },
     {
-      "nome": "Arautos do Evangelho — Liturgia Diária 09/12/2026",
-      "url": "https://www.arautos.org/liturgia-diaria"
+      "nome": "Mundo dos Católicos — Liturgia Diária 10/12/2026",
+      "url": "https://www.mundodoscatolicos.com.br/liturgia-diaria/2a-semana-do-advento-quinta-feira-10-12-2026/"
     },
     {
       "nome": "Liturgia Diária — CNBB",
       "url": "https://liturgiadiaria.edicoescnbb.com.br/"
     }
   ],
-  "aviso": "A página da CNBB não pôde ser lida automaticamente hoje; dados conferidos em Vatican News e Arautos do Evangelho, que coincidem.",
-  "gerado_em": "2026-12-09T04:48:27-03:00",
-  "audio": "audio/2026-12-09.mp3",
-  "audio_duracao": "2:34"
+  "aviso": "A página da CNBB não pôde ser lida automaticamente hoje; dados conferidos em Vatican News e Mundo dos Católicos, que coincidem. No Calendário Romano Geral, hoje é também memória facultativa de Nossa Senhora de Loreto.",
+  "gerado_em": "2026-12-10T04:48:59-03:00",
+  "audio": "audio/2026-12-10.mp3",
+  "audio_duracao": "2:23"
 }

@@ -1,0 +1,49 @@
+{
+  "data": "2026-12-11",
+  "data_extenso": "Sexta-feira, 11 de dezembro de 2026",
+  "tempo": "2ª semana do Advento",
+  "ano": "Ano B",
+  "celebracao": "Sexta-feira da 2ª semana do Advento",
+  "grau": "Féria",
+  "cor": "roxo",
+  "leituras": [
+    {
+      "tipo": "1ª Leitura",
+      "ref": "Is 48,17-19",
+      "resumo": "Deus se apresenta como o mestre que ensina o bem e guia pelo caminho certo. Se o povo o tivesse escutado, sua paz seria como um rio e a justiça como as ondas do mar."
+    },
+    {
+      "tipo": "Salmo responsorial",
+      "ref": "Sl 1",
+      "resumo": "Feliz quem não segue o conselho dos maus e se alegra na lei do Senhor: é como árvore plantada junto às águas, que dá fruto a seu tempo."
+    },
+    {
+      "tipo": "Evangelho",
+      "ref": "Mt 11,16-19",
+      "resumo": "Jesus compara sua geração a crianças na praça que nada aceitam: rejeitaram o jejum de João e criticam Jesus por comer com pecadores. \"A sabedoria foi justificada pelas suas obras.\""
+    }
+  ],
+  "dsi": [
+    "Isaías une paz e justiça: a paz do povo correria como um rio se a justiça fosse vivida. A constituição Gaudium et Spes ensina que a paz não é mera ausência de guerra, mas obra da justiça. Uma sociedade só alcança paz duradoura quando se orienta pelo bem comum e respeita a dignidade de cada pessoa; como a árvore do Salmo 1, a vida social dá frutos quando está enraizada no que é justo.",
+    "O Evangelho denuncia a atitude de quem tudo critica e com nada se compromete, desqualificando sempre o outro. Jesus, ao contrário, senta-se à mesa com os excluídos. A Fratelli Tutti convida à amizade social e ao diálogo que superam a polarização, e a Caritas in Veritate lembra que a caridade se prova em obras concretas de solidariedade: é pelos frutos que a sabedoria se mostra verdadeira."
+  ],
+  "viver": "Troque hoje uma crítica por uma ação. Em casa, escute antes de julgar. No trabalho e no serviço público, em vez de apontar culpados, ofereça uma solução concreta a quem espera por ela. E reserve alguns minutos para alguém que costuma ficar de fora.",
+  "fontes": [
+    {
+      "nome": "Vatican News — Palavra do dia (11/12/2026)",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/11.html"
+    },
+    {
+      "nome": "Mundo dos Católicos — Liturgia Diária 11/12/2026",
+      "url": "https://www.mundodoscatolicos.com.br/liturgia-diaria/2a-semana-do-advento-sexta-feira-11-12-2026/"
+    },
+    {
+      "nome": "Liturgia Diária — CNBB",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br/"
+    }
+  ],
+  "aviso": "A página da CNBB não pôde ser lida automaticamente hoje; dados conferidos em Vatican News e Mundo dos Católicos, que coincidem. No Calendário Romano Geral, hoje é também memória facultativa de São Dâmaso I, papa.",
+  "gerado_em": "2026-12-11T04:48:35-03:00",
+  "audio": "audio/2026-12-11.mp3",
+  "audio_duracao": "2:42"
+}

@@ -1,0 +1,49 @@
+{
+  "data": "2026-12-12",
+  "data_extenso": "Sábado, 12 de dezembro de 2026",
+  "tempo": "2ª semana do Advento",
+  "ano": "Ano B",
+  "celebracao": "Nossa Senhora de Guadalupe, Padroeira da América",
+  "grau": "Festa",
+  "cor": "branco",
+  "leituras": [
+    {
+      "tipo": "1ª Leitura",
+      "ref": "Gl 4,4-7",
+      "resumo": "Na plenitude dos tempos, Deus enviou seu Filho, nascido de mulher. Por ele deixamos de ser escravos e nos tornamos filhos e herdeiros, que podem chamar Deus de Pai."
+    },
+    {
+      "tipo": "Salmo responsorial",
+      "ref": "Sl 95(96)",
+      "resumo": "Convite a cantar um canto novo ao Senhor e a anunciar sua glória e suas maravilhas entre todos os povos."
+    },
+    {
+      "tipo": "Evangelho",
+      "ref": "Lc 1,39-47",
+      "resumo": "Maria vai às pressas visitar Isabel, que a reconhece como bendita entre as mulheres e mãe do Senhor. Maria responde com um louvor alegre: \"Minha alma engrandece o Senhor\"."
+    }
+  ],
+  "dsi": [
+    "Em 1531, a Mãe de Deus apareceu a Juan Diego, um indígena simples, falando sua língua e com os traços de seu povo, e escolheu um pobre como mensageiro. Guadalupe ilumina a opção preferencial pelos pobres e a igual dignidade de toda pessoa humana, de qualquer origem ou cultura, como ensina a Gaudium et Spes. Se todos somos filhos e herdeiros, como lembra São Paulo, ninguém pode ser tratado como estrangeiro ou como menos.",
+    "A Visitação é escola de solidariedade: Maria não espera ser procurada, põe-se a caminho para servir. A Fratelli Tutti chama a uma fraternidade aberta, que atravessa fronteiras, e o Compêndio da Doutrina Social da Igreja apresenta a solidariedade como a determinação firme e perseverante de empenhar-se pelo bem comum, o bem de todos e de cada um."
+  ],
+  "viver": "Faça hoje uma visita: um telefonema a um parente esquecido, tempo de qualidade com quem está em casa, atenção verdadeira a quem chega até você no trabalho. No serviço público, atenda a pessoa mais simples com o mesmo respeito que daria a uma autoridade. E, como Maria, termine o dia em ação de graças.",
+  "fontes": [
+    {
+      "nome": "Mundo dos Católicos — Liturgia Diária 12/12/2026",
+      "url": "https://www.mundodoscatolicos.com.br/liturgia-diaria/bem-aventurada-virgem-maria-de-guadalupe-padroeira-principal-da-america-festa-sabado-12-12-2026/"
+    },
+    {
+      "nome": "Paróquia de Capoeiras — Dia 12 de dezembro de 2026",
+      "url": "https://www.paroquiadecapoeiras.org.br/post/dia-12-de-dezembro-de-2026"
+    },
+    {
+      "nome": "Liturgia Diária CNBB",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br/"
+    }
+  ],
+  "aviso": "A página da CNBB não carregou os dados de hoje; leituras conferidas em duas outras fontes. Cor litúrgica (branco) segue a norma para festas de Nossa Senhora.",
+  "gerado_em": "2026-12-12T01:55:00-03:00",
+  "audio": "audio/2026-12-12.mp3",
+  "audio_duracao": "2:25"
+}

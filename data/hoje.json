@@ -1,49 +1,54 @@
 {
-  "data": "2026-12-12",
-  "data_extenso": "Sábado, 12 de dezembro de 2026",
-  "tempo": "2ª semana do Advento",
+  "data": "2026-12-13",
+  "data_extenso": "Domingo, 13 de dezembro de 2026",
+  "tempo": "3ª semana do Advento",
   "ano": "Ano B",
-  "celebracao": "Nossa Senhora de Guadalupe, Padroeira da América",
-  "grau": "Festa",
-  "cor": "branco",
+  "celebracao": "3º Domingo do Advento (Domingo Gaudete)",
+  "grau": "",
+  "cor": "rosa",
   "leituras": [
     {
       "tipo": "1ª Leitura",
-      "ref": "Gl 4,4-7",
-      "resumo": "Na plenitude dos tempos, Deus enviou seu Filho, nascido de mulher. Por ele deixamos de ser escravos e nos tornamos filhos e herdeiros, que podem chamar Deus de Pai."
+      "ref": "Is 61,1-2a.10-11",
+      "resumo": "O profeta, ungido pelo Espírito do Senhor, é enviado para levar a boa notícia aos pobres, curar os corações feridos e anunciar a libertação aos cativos. Deus faz germinar a justiça como a terra faz brotar a semente."
     },
     {
       "tipo": "Salmo responsorial",
-      "ref": "Sl 95(96)",
-      "resumo": "Convite a cantar um canto novo ao Senhor e a anunciar sua glória e suas maravilhas entre todos os povos."
+      "ref": "Lc 1,46-48.49-50.53-54 (R. Is 61,10b)",
+      "resumo": "No lugar do salmo, o Magnificat: Maria exulta em Deus, que olha para os humildes, sacia os famintos e despede os ricos de mãos vazias."
+    },
+    {
+      "tipo": "2ª Leitura",
+      "ref": "1Ts 5,16-24",
+      "resumo": "Paulo pede alegria constante, oração sem cessar e gratidão em tudo; não apagar o Espírito, examinar tudo e guardar o que é bom."
     },
     {
       "tipo": "Evangelho",
-      "ref": "Lc 1,39-47",
-      "resumo": "Maria vai às pressas visitar Isabel, que a reconhece como bendita entre as mulheres e mãe do Senhor. Maria responde com um louvor alegre: \"Minha alma engrandece o Senhor\"."
+      "ref": "Jo 1,6-8.19-28",
+      "resumo": "Interrogado sobre quem é, João Batista não se põe no centro: \"Eu sou a voz que grita no deserto\". Ele aponta para Aquele que já está no meio do povo e ainda não é reconhecido."
     }
   ],
   "dsi": [
-    "Em 1531, a Mãe de Deus apareceu a Juan Diego, um indígena simples, falando sua língua e com os traços de seu povo, e escolheu um pobre como mensageiro. Guadalupe ilumina a opção preferencial pelos pobres e a igual dignidade de toda pessoa humana, de qualquer origem ou cultura, como ensina a Gaudium et Spes. Se todos somos filhos e herdeiros, como lembra São Paulo, ninguém pode ser tratado como estrangeiro ou como menos.",
-    "A Visitação é escola de solidariedade: Maria não espera ser procurada, põe-se a caminho para servir. A Fratelli Tutti chama a uma fraternidade aberta, que atravessa fronteiras, e o Compêndio da Doutrina Social da Igreja apresenta a solidariedade como a determinação firme e perseverante de empenhar-se pelo bem comum, o bem de todos e de cada um."
+    "A alegria do Gaudete não é distração: nasce de uma missão. A boa notícia é anunciada primeiro aos pobres, aos feridos e aos presos, o que ecoa a opção preferencial pelos pobres e a dignidade de toda pessoa humana. O Magnificat recorda a destinação universal dos bens: ninguém deve passar fome enquanto outros acumulam. Como ensina a Gaudium et Spes, as alegrias e as esperanças, as tristezas e as angústias dos pobres são também as dos discípulos de Cristo.",
+    "João Batista é modelo de serviço: não busca poder nem prestígio, apenas prepara o caminho e aponta para Cristo. É o espírito de quem exerce a autoridade como serviço ao bem comum, tema caro ao Compêndio da Doutrina Social da Igreja e à Fratelli Tutti, que pede uma política e uma vida pública a serviço de todos, sobretudo dos últimos."
   ],
-  "viver": "Faça hoje uma visita: um telefonema a um parente esquecido, tempo de qualidade com quem está em casa, atenção verdadeira a quem chega até você no trabalho. No serviço público, atenda a pessoa mais simples com o mesmo respeito que daria a uma autoridade. E, como Maria, termine o dia em ação de graças.",
+  "viver": "Escolha hoje uma pessoa ferida, sozinha ou em necessidade e leve a ela um gesto concreto de alegria: uma visita, uma ligação, uma ajuda. Em família, agradeçam juntos por algo bom da semana. No trabalho e no serviço público, atenda quem chega como João Batista: sem se pôr no centro, com humildade, preparando o caminho para que a justiça aconteça.",
   "fontes": [
     {
-      "nome": "Mundo dos Católicos — Liturgia Diária 12/12/2026",
-      "url": "https://www.mundodoscatolicos.com.br/liturgia-diaria/bem-aventurada-virgem-maria-de-guadalupe-padroeira-principal-da-america-festa-sabado-12-12-2026/"
+      "nome": "Arautos do Evangelho — Liturgia Diária 13/12/2026",
+      "url": "https://www.arautos.org/liturgia-diaria?date=2026-12-13"
     },
     {
-      "nome": "Paróquia de Capoeiras — Dia 12 de dezembro de 2026",
-      "url": "https://www.paroquiadecapoeiras.org.br/post/dia-12-de-dezembro-de-2026"
+      "nome": "Missário — 3º Domingo do Advento, 13/12/2026",
+      "url": "https://www.missario.com.br/liturgia-deste-domingo/"
     },
     {
       "nome": "Liturgia Diária CNBB",
       "url": "https://liturgiadiaria.edicoescnbb.com.br/"
     }
   ],
-  "aviso": "A página da CNBB não carregou os dados de hoje; leituras conferidas em duas outras fontes. Cor litúrgica (branco) segue a norma para festas de Nossa Senhora.",
-  "gerado_em": "2026-12-12T01:55:00-03:00",
-  "audio": "audio/2026-12-12.mp3",
-  "audio_duracao": "2:25"
+  "aviso": "A página da CNBB não carregou os dados de hoje; leituras conferidas em duas outras fontes. A memória de Santa Luzia é omitida por cair no domingo. A cor pode ser rosa ou roxo.",
+  "gerado_em": "2026-12-13T04:49:03-03:00",
+  "audio": "audio/2026-12-13.mp3",
+  "audio_duracao": "2:51"
 }

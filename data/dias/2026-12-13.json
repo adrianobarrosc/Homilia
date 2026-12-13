@@ -1,0 +1,54 @@
+{
+  "data": "2026-12-13",
+  "data_extenso": "Domingo, 13 de dezembro de 2026",
+  "tempo": "3ª semana do Advento",
+  "ano": "Ano B",
+  "celebracao": "3º Domingo do Advento (Domingo Gaudete)",
+  "grau": "",
+  "cor": "rosa",
+  "leituras": [
+    {
+      "tipo": "1ª Leitura",
+      "ref": "Is 61,1-2a.10-11",
+      "resumo": "O profeta, ungido pelo Espírito do Senhor, é enviado para levar a boa notícia aos pobres, curar os corações feridos e anunciar a libertação aos cativos. Deus faz germinar a justiça como a terra faz brotar a semente."
+    },
+    {
+      "tipo": "Salmo responsorial",
+      "ref": "Lc 1,46-48.49-50.53-54 (R. Is 61,10b)",
+      "resumo": "No lugar do salmo, o Magnificat: Maria exulta em Deus, que olha para os humildes, sacia os famintos e despede os ricos de mãos vazias."
+    },
+    {
+      "tipo": "2ª Leitura",
+      "ref": "1Ts 5,16-24",
+      "resumo": "Paulo pede alegria constante, oração sem cessar e gratidão em tudo; não apagar o Espírito, examinar tudo e guardar o que é bom."
+    },
+    {
+      "tipo": "Evangelho",
+      "ref": "Jo 1,6-8.19-28",
+      "resumo": "Interrogado sobre quem é, João Batista não se põe no centro: \"Eu sou a voz que grita no deserto\". Ele aponta para Aquele que já está no meio do povo e ainda não é reconhecido."
+    }
+  ],
+  "dsi": [
+    "A alegria do Gaudete não é distração: nasce de uma missão. A boa notícia é anunciada primeiro aos pobres, aos feridos e aos presos, o que ecoa a opção preferencial pelos pobres e a dignidade de toda pessoa humana. O Magnificat recorda a destinação universal dos bens: ninguém deve passar fome enquanto outros acumulam. Como ensina a Gaudium et Spes, as alegrias e as esperanças, as tristezas e as angústias dos pobres são também as dos discípulos de Cristo.",
+    "João Batista é modelo de serviço: não busca poder nem prestígio, apenas prepara o caminho e aponta para Cristo. É o espírito de quem exerce a autoridade como serviço ao bem comum, tema caro ao Compêndio da Doutrina Social da Igreja e à Fratelli Tutti, que pede uma política e uma vida pública a serviço de todos, sobretudo dos últimos."
+  ],
+  "viver": "Escolha hoje uma pessoa ferida, sozinha ou em necessidade e leve a ela um gesto concreto de alegria: uma visita, uma ligação, uma ajuda. Em família, agradeçam juntos por algo bom da semana. No trabalho e no serviço público, atenda quem chega como João Batista: sem se pôr no centro, com humildade, preparando o caminho para que a justiça aconteça.",
+  "fontes": [
+    {
+      "nome": "Arautos do Evangelho — Liturgia Diária 13/12/2026",
+      "url": "https://www.arautos.org/liturgia-diaria?date=2026-12-13"
+    },
+    {
+      "nome": "Missário — 3º Domingo do Advento, 13/12/2026",
+      "url": "https://www.missario.com.br/liturgia-deste-domingo/"
+    },
+    {
+      "nome": "Liturgia Diária CNBB",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br/"
+    }
+  ],
+  "aviso": "A página da CNBB não carregou os dados de hoje; leituras conferidas em duas outras fontes. A memória de Santa Luzia é omitida por cair no domingo. A cor pode ser rosa ou roxo.",
+  "gerado_em": "2026-12-13T04:49:03-03:00",
+  "audio": "audio/2026-12-13.mp3",
+  "audio_duracao": "2:51"
+}

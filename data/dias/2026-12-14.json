@@ -1,0 +1,49 @@
+{
+  "data": "2026-12-14",
+  "data_extenso": "Segunda-feira, 14 de dezembro de 2026",
+  "tempo": "3ª semana do Advento",
+  "ano": "Ano B",
+  "celebracao": "São João da Cruz, presbítero e doutor da Igreja (segunda-feira da 3ª semana do Advento)",
+  "grau": "Memória",
+  "cor": "branco",
+  "leituras": [
+    {
+      "tipo": "1ª Leitura",
+      "ref": "Nm 24,2-7.15-17a",
+      "resumo": "Balaão, profeta estrangeiro chamado para amaldiçoar Israel, é tomado pelo Espírito de Deus e abençoa o povo. Ele vê de longe uma estrela que surge de Jacó, anúncio do Messias."
+    },
+    {
+      "tipo": "Salmo responsorial",
+      "ref": "Sl 24(25),4bc-5ab.6-7bc.8-9 (R. 4b)",
+      "resumo": "Pedimos que o Senhor nos ensine os seus caminhos. Ele é bom e reto, recorda a sua misericórdia e guia os humildes na justiça."
+    },
+    {
+      "tipo": "Evangelho",
+      "ref": "Mt 21,23-27",
+      "resumo": "Os chefes do templo questionam a autoridade de Jesus, que responde perguntando sobre o batismo de João. Calculando o que lhes convém, eles se esquivam: \"Não sabemos\". Quem não busca a verdade com sinceridade não a reconhece."
+    }
+  ],
+  "dsi": [
+    "O Evangelho fala de autoridade. Para a Doutrina Social da Igreja, toda autoridade vem de Deus e existe para servir ao bem comum, não para proteger posições ou interesses. Os chefes do templo trocam a verdade pelo cálculo: medem o custo de cada resposta. A Gaudium et Spes ensina que o poder público se legitima ao promover o bem de todos dentro da ordem moral, e a Caritas in Veritate lembra que, sem verdade, a caridade se esvazia e a vida social fica à mercê de interesses de ocasião.",
+    "Balaão mostra que Deus pode falar por quem está de fora. A solidariedade e a busca do bem comum pedem escuta honesta, inclusive de quem pensa diferente. São João da Cruz, que suportou prisão injusta sem perder a paz, testemunha que a liberdade interior é o que permite servir sem medo."
+  ],
+  "viver": "Diante de cada decisão, pergunte primeiro o que é verdadeiro e justo, e só depois o que é conveniente. Em casa, responda com franqueza, sem evasivas. No trabalho e no serviço público, assuma suas escolhas e explique seus motivos com clareza. Exerça a autoridade que tiver, por menor que seja, como serviço.",
+  "fontes": [
+    {
+      "nome": "EWTN – Leituras de 14/12/2026",
+      "url": "https://www.ewtn.com/es/catolicismo/lecturas/2026-12-14"
+    },
+    {
+      "nome": "Universalis – 14/12/2026",
+      "url": "https://universalis.com/Australia/20261214/today.htm"
+    },
+    {
+      "nome": "Liturgia Diária – CNBB",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br/"
+    }
+  ],
+  "aviso": "A página da CNBB não pôde ser lida hoje; dados conferidos em duas outras fontes com a data de hoje.",
+  "gerado_em": "2026-12-14T04:48:52-03:00",
+  "audio": "audio/2026-12-14.mp3",
+  "audio_duracao": "3:21"
+}

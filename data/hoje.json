@@ -1,54 +1,49 @@
 {
-  "data": "2026-12-13",
-  "data_extenso": "Domingo, 13 de dezembro de 2026",
+  "data": "2026-12-14",
+  "data_extenso": "Segunda-feira, 14 de dezembro de 2026",
   "tempo": "3ª semana do Advento",
   "ano": "Ano B",
-  "celebracao": "3º Domingo do Advento (Domingo Gaudete)",
-  "grau": "",
-  "cor": "rosa",
+  "celebracao": "São João da Cruz, presbítero e doutor da Igreja (segunda-feira da 3ª semana do Advento)",
+  "grau": "Memória",
+  "cor": "branco",
   "leituras": [
     {
       "tipo": "1ª Leitura",
-      "ref": "Is 61,1-2a.10-11",
-      "resumo": "O profeta, ungido pelo Espírito do Senhor, é enviado para levar a boa notícia aos pobres, curar os corações feridos e anunciar a libertação aos cativos. Deus faz germinar a justiça como a terra faz brotar a semente."
+      "ref": "Nm 24,2-7.15-17a",
+      "resumo": "Balaão, profeta estrangeiro chamado para amaldiçoar Israel, é tomado pelo Espírito de Deus e abençoa o povo. Ele vê de longe uma estrela que surge de Jacó, anúncio do Messias."
     },
     {
       "tipo": "Salmo responsorial",
-      "ref": "Lc 1,46-48.49-50.53-54 (R. Is 61,10b)",
-      "resumo": "No lugar do salmo, o Magnificat: Maria exulta em Deus, que olha para os humildes, sacia os famintos e despede os ricos de mãos vazias."
-    },
-    {
-      "tipo": "2ª Leitura",
-      "ref": "1Ts 5,16-24",
-      "resumo": "Paulo pede alegria constante, oração sem cessar e gratidão em tudo; não apagar o Espírito, examinar tudo e guardar o que é bom."
+      "ref": "Sl 24(25),4bc-5ab.6-7bc.8-9 (R. 4b)",
+      "resumo": "Pedimos que o Senhor nos ensine os seus caminhos. Ele é bom e reto, recorda a sua misericórdia e guia os humildes na justiça."
     },
     {
       "tipo": "Evangelho",
-      "ref": "Jo 1,6-8.19-28",
-      "resumo": "Interrogado sobre quem é, João Batista não se põe no centro: \"Eu sou a voz que grita no deserto\". Ele aponta para Aquele que já está no meio do povo e ainda não é reconhecido."
+      "ref": "Mt 21,23-27",
+      "resumo": "Os chefes do templo questionam a autoridade de Jesus, que responde perguntando sobre o batismo de João. Calculando o que lhes convém, eles se esquivam: \"Não sabemos\". Quem não busca a verdade com sinceridade não a reconhece."
     }
   ],
   "dsi": [
-    "A alegria do Gaudete não é distração: nasce de uma missão. A boa notícia é anunciada primeiro aos pobres, aos feridos e aos presos, o que ecoa a opção preferencial pelos pobres e a dignidade de toda pessoa humana. O Magnificat recorda a destinação universal dos bens: ninguém deve passar fome enquanto outros acumulam. Como ensina a Gaudium et Spes, as alegrias e as esperanças, as tristezas e as angústias dos pobres são também as dos discípulos de Cristo.",
-    "João Batista é modelo de serviço: não busca poder nem prestígio, apenas prepara o caminho e aponta para Cristo. É o espírito de quem exerce a autoridade como serviço ao bem comum, tema caro ao Compêndio da Doutrina Social da Igreja e à Fratelli Tutti, que pede uma política e uma vida pública a serviço de todos, sobretudo dos últimos."
+    "O Evangelho fala de autoridade. Para a Doutrina Social da Igreja, toda autoridade vem de Deus e existe para servir ao bem comum, não para proteger posições ou interesses. Os chefes do templo trocam a verdade pelo cálculo: medem o custo de cada resposta. A Gaudium et Spes ensina que o poder público se legitima ao promover o bem de todos dentro da ordem moral, e a Caritas in Veritate lembra que, sem verdade, a caridade se esvazia e a vida social fica à mercê de interesses de ocasião.",
+    "Balaão mostra que Deus pode falar por quem está de fora. A solidariedade e a busca do bem comum pedem escuta honesta, inclusive de quem pensa diferente. São João da Cruz, que suportou prisão injusta sem perder a paz, testemunha que a liberdade interior é o que permite servir sem medo."
   ],
-  "viver": "Escolha hoje uma pessoa ferida, sozinha ou em necessidade e leve a ela um gesto concreto de alegria: uma visita, uma ligação, uma ajuda. Em família, agradeçam juntos por algo bom da semana. No trabalho e no serviço público, atenda quem chega como João Batista: sem se pôr no centro, com humildade, preparando o caminho para que a justiça aconteça.",
+  "viver": "Diante de cada decisão, pergunte primeiro o que é verdadeiro e justo, e só depois o que é conveniente. Em casa, responda com franqueza, sem evasivas. No trabalho e no serviço público, assuma suas escolhas e explique seus motivos com clareza. Exerça a autoridade que tiver, por menor que seja, como serviço.",
   "fontes": [
     {
-      "nome": "Arautos do Evangelho — Liturgia Diária 13/12/2026",
-      "url": "https://www.arautos.org/liturgia-diaria?date=2026-12-13"
+      "nome": "EWTN – Leituras de 14/12/2026",
+      "url": "https://www.ewtn.com/es/catolicismo/lecturas/2026-12-14"
     },
     {
-      "nome": "Missário — 3º Domingo do Advento, 13/12/2026",
-      "url": "https://www.missario.com.br/liturgia-deste-domingo/"
+      "nome": "Universalis – 14/12/2026",
+      "url": "https://universalis.com/Australia/20261214/today.htm"
     },
     {
-      "nome": "Liturgia Diária CNBB",
+      "nome": "Liturgia Diária – CNBB",
       "url": "https://liturgiadiaria.edicoescnbb.com.br/"
     }
   ],
-  "aviso": "A página da CNBB não carregou os dados de hoje; leituras conferidas em duas outras fontes. A memória de Santa Luzia é omitida por cair no domingo. A cor pode ser rosa ou roxo.",
-  "gerado_em": "2026-12-13T04:49:03-03:00",
-  "audio": "audio/2026-12-13.mp3",
-  "audio_duracao": "2:51"
+  "aviso": "A página da CNBB não pôde ser lida hoje; dados conferidos em duas outras fontes com a data de hoje.",
+  "gerado_em": "2026-12-14T04:48:52-03:00",
+  "audio": "audio/2026-12-14.mp3",
+  "audio_duracao": "3:21"
 }

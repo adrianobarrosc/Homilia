@@ -1,0 +1,49 @@
+{
+  "data": "2026-12-15",
+  "data_extenso": "Terça-feira, 15 de dezembro de 2026",
+  "tempo": "3ª semana do Advento",
+  "ano": "Ano B",
+  "celebracao": "Terça-feira da 3ª semana do Advento",
+  "grau": "Féria",
+  "cor": "roxo",
+  "leituras": [
+    {
+      "tipo": "1ª Leitura",
+      "ref": "Sf 3,1-2.9-13",
+      "resumo": "Sofonias denuncia a cidade rebelde que não escuta nem confia em Deus. Mas anuncia um resto fiel: um povo humilde e pobre, que se abriga no Senhor, não pratica a injustiça e não engana."
+    },
+    {
+      "tipo": "Salmo responsorial",
+      "ref": "Sl 33(34),2-3.6-7.17-18.19.23",
+      "resumo": "O Senhor escuta o clamor do pobre, livra-o de suas angústias e está perto dos corações abatidos."
+    },
+    {
+      "tipo": "Evangelho",
+      "ref": "Mt 21,28-32",
+      "resumo": "Na parábola dos dois filhos, um recusa ir à vinha mas se arrepende e vai; o outro promete e não vai. Jesus diz aos chefes que publicanos e prostitutas os precedem no Reino, porque creram e se converteram."
+    }
+  ],
+  "dsi": [
+    "A Palavra de hoje lembra que a fé se mede pelas obras, não pelas declarações. O filho que diz \"sim\" e não vai é imagem de uma religiosidade de fachada e também de estruturas que proclamam a justiça sem praticá-la. A Doutrina Social da Igreja ensina que o bem comum se constrói com gestos concretos de verdade e justiça, e que a coerência entre fé e vida é exigência para o cristão na sociedade (Compêndio da Doutrina Social da Igreja; Gaudium et Spes).",
+    "Sofonias mostra que Deus confia o futuro aos pobres e humildes. Por isso a opção preferencial pelos pobres não é ideologia, mas o olhar do próprio Deus, que escuta o clamor do pobre, como canta o salmo. Na Fratelli Tutti, o Papa Francisco, a partir da parábola do bom samaritano, recorda que ninguém pode passar ao largo de quem sofre. A conversão do Advento é pessoal e social: abandonar a mentira, a corrupção e a indiferença."
+  ],
+  "viver": "Revise um compromisso que você assumiu e deixou de cumprir, em casa ou no trabalho, e dê hoje um passo concreto para honrá-lo. No serviço público, lembre que cada processo parado tem uma pessoa esperando: resolva hoje um caso pendente. Que o seu sim seja sim, com obras.",
+  "fontes": [
+    {
+      "nome": "Bom Católico — Liturgia de 15/12/2026",
+      "url": "https://bomcatolico.com.br/liturgia-diaria/15-de-dezembro-de-2026"
+    },
+    {
+      "nome": "Catholic Readings — 15/12/2026",
+      "url": "https://catholicreadings.org/1512202-6/"
+    },
+    {
+      "nome": "Liturgia Diária — CNBB",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br/"
+    }
+  ],
+  "aviso": "A página da CNBB não pôde ser lida hoje; dados conferidos em duas outras fontes com a data de hoje.",
+  "gerado_em": "2026-12-15T04:48:29-03:00",
+  "audio": "audio/2026-12-15.mp3",
+  "audio_duracao": "2:30"
+}

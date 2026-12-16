@@ -1,49 +1,49 @@
 {
-  "data": "2026-12-15",
-  "data_extenso": "Terça-feira, 15 de dezembro de 2026",
+  "data": "2026-12-16",
+  "data_extenso": "Quarta-feira, 16 de dezembro de 2026",
   "tempo": "3ª semana do Advento",
   "ano": "Ano B",
-  "celebracao": "Terça-feira da 3ª semana do Advento",
+  "celebracao": "Quarta-feira da 3ª semana do Advento",
   "grau": "Féria",
   "cor": "roxo",
   "leituras": [
     {
       "tipo": "1ª Leitura",
-      "ref": "Sf 3,1-2.9-13",
-      "resumo": "Sofonias denuncia a cidade rebelde que não escuta nem confia em Deus. Mas anuncia um resto fiel: um povo humilde e pobre, que se abriga no Senhor, não pratica a injustiça e não engana."
+      "ref": "Is 45,6b-8.18.21b-25",
+      "resumo": "Deus se apresenta como o único Senhor, criador de tudo, e pede que os céus derramem a justiça e a terra faça brotar a salvação. Ele convida todos os povos, até os confins da terra, a se voltarem para Ele e serem salvos."
     },
     {
       "tipo": "Salmo responsorial",
-      "ref": "Sl 33(34),2-3.6-7.17-18.19.23",
-      "resumo": "O Senhor escuta o clamor do pobre, livra-o de suas angústias e está perto dos corações abatidos."
+      "ref": "Sl 84(85),9ab-10.11-12.13-14",
+      "resumo": "A salvação está perto dos que temem o Senhor: a paz e a justiça se abraçam, a verdade brota da terra e Deus dará o que é bom."
     },
     {
       "tipo": "Evangelho",
-      "ref": "Mt 21,28-32",
-      "resumo": "Na parábola dos dois filhos, um recusa ir à vinha mas se arrepende e vai; o outro promete e não vai. Jesus diz aos chefes que publicanos e prostitutas os precedem no Reino, porque creram e se converteram."
+      "ref": "Lc 7,19-23",
+      "resumo": "João Batista manda perguntar se Jesus é aquele que deveria vir. Jesus responde com fatos: cegos veem, coxos andam, doentes são curados e aos pobres é anunciada a Boa Notícia."
     }
   ],
   "dsi": [
-    "A Palavra de hoje lembra que a fé se mede pelas obras, não pelas declarações. O filho que diz \"sim\" e não vai é imagem de uma religiosidade de fachada e também de estruturas que proclamam a justiça sem praticá-la. A Doutrina Social da Igreja ensina que o bem comum se constrói com gestos concretos de verdade e justiça, e que a coerência entre fé e vida é exigência para o cristão na sociedade (Compêndio da Doutrina Social da Igreja; Gaudium et Spes).",
-    "Sofonias mostra que Deus confia o futuro aos pobres e humildes. Por isso a opção preferencial pelos pobres não é ideologia, mas o olhar do próprio Deus, que escuta o clamor do pobre, como canta o salmo. Na Fratelli Tutti, o Papa Francisco, a partir da parábola do bom samaritano, recorda que ninguém pode passar ao largo de quem sofre. A conversão do Advento é pessoal e social: abandonar a mentira, a corrupção e a indiferença."
+    "Jesus não se identifica com títulos, mas com obras: \"Ide contar a João o que vistes e ouvistes.\" O sinal do Messias é o cuidado concreto com quem sofre e a Boa Notícia anunciada aos pobres. Daqui nasce a opção preferencial pelos pobres, que não é ideologia, mas o próprio modo de Deus agir. O Compêndio da Doutrina Social da Igreja coloca a dignidade de cada pessoa humana como fundamento de toda a vida social.",
+    "Isaías fala de uma justiça que desce do céu e de uma salvação que brota da terra: a justiça é dom de Deus, mas pede a colaboração humana. Na Caritas in Veritate, Bento XVI recorda que a caridade exige a justiça e se traduz em obras pelo bem comum. Somos chamados a ser sinais, para que outros reconheçam Cristo pelo que fazemos, sobretudo pelos mais frágeis."
   ],
-  "viver": "Revise um compromisso que você assumiu e deixou de cumprir, em casa ou no trabalho, e dê hoje um passo concreto para honrá-lo. No serviço público, lembre que cada processo parado tem uma pessoa esperando: resolva hoje um caso pendente. Que o seu sim seja sim, com obras.",
+  "viver": "Pergunte-se: se alguém quisesse saber quem é Jesus olhando para a minha vida, o que veria? Escolha hoje um gesto concreto de cuidado: visite ou telefone para alguém doente ou sozinho; em casa, escute com paciência. No trabalho e no serviço público, atenda com atenção especial quem tem menos voz e menos recursos. Que as obras falem por nós.",
   "fontes": [
     {
-      "nome": "Bom Católico — Liturgia de 15/12/2026",
-      "url": "https://bomcatolico.com.br/liturgia-diaria/15-de-dezembro-de-2026"
+      "nome": "Vatican News — Palavra do dia, 16/12/2026",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/16.html"
     },
     {
-      "nome": "Catholic Readings — 15/12/2026",
-      "url": "https://catholicreadings.org/1512202-6/"
+      "nome": "Dehonianos — Liturgia de 16/12/2026",
+      "url": "https://www.dehonianos.org/liturgia/?mc_id=5980"
     },
     {
       "nome": "Liturgia Diária — CNBB",
       "url": "https://liturgiadiaria.edicoescnbb.com.br/"
     }
   ],
-  "aviso": "A página da CNBB não pôde ser lida hoje; dados conferidos em duas outras fontes com a data de hoje.",
-  "gerado_em": "2026-12-15T04:48:29-03:00",
-  "audio": "audio/2026-12-15.mp3",
-  "audio_duracao": "2:30"
+  "aviso": "A página da CNBB não pôde ser lida hoje; leituras conferidas em duas outras fontes com a data de hoje (o salmo segue o Lecionário, sem segunda confirmação online).",
+  "gerado_em": "2026-12-16T04:48:42-03:00",
+  "audio": "audio/2026-12-16.mp3",
+  "audio_duracao": "3:00"
 }

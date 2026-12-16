@@ -1,0 +1,49 @@
+{
+  "data": "2026-12-16",
+  "data_extenso": "Quarta-feira, 16 de dezembro de 2026",
+  "tempo": "3ª semana do Advento",
+  "ano": "Ano B",
+  "celebracao": "Quarta-feira da 3ª semana do Advento",
+  "grau": "Féria",
+  "cor": "roxo",
+  "leituras": [
+    {
+      "tipo": "1ª Leitura",
+      "ref": "Is 45,6b-8.18.21b-25",
+      "resumo": "Deus se apresenta como o único Senhor, criador de tudo, e pede que os céus derramem a justiça e a terra faça brotar a salvação. Ele convida todos os povos, até os confins da terra, a se voltarem para Ele e serem salvos."
+    },
+    {
+      "tipo": "Salmo responsorial",
+      "ref": "Sl 84(85),9ab-10.11-12.13-14",
+      "resumo": "A salvação está perto dos que temem o Senhor: a paz e a justiça se abraçam, a verdade brota da terra e Deus dará o que é bom."
+    },
+    {
+      "tipo": "Evangelho",
+      "ref": "Lc 7,19-23",
+      "resumo": "João Batista manda perguntar se Jesus é aquele que deveria vir. Jesus responde com fatos: cegos veem, coxos andam, doentes são curados e aos pobres é anunciada a Boa Notícia."
+    }
+  ],
+  "dsi": [
+    "Jesus não se identifica com títulos, mas com obras: \"Ide contar a João o que vistes e ouvistes.\" O sinal do Messias é o cuidado concreto com quem sofre e a Boa Notícia anunciada aos pobres. Daqui nasce a opção preferencial pelos pobres, que não é ideologia, mas o próprio modo de Deus agir. O Compêndio da Doutrina Social da Igreja coloca a dignidade de cada pessoa humana como fundamento de toda a vida social.",
+    "Isaías fala de uma justiça que desce do céu e de uma salvação que brota da terra: a justiça é dom de Deus, mas pede a colaboração humana. Na Caritas in Veritate, Bento XVI recorda que a caridade exige a justiça e se traduz em obras pelo bem comum. Somos chamados a ser sinais, para que outros reconheçam Cristo pelo que fazemos, sobretudo pelos mais frágeis."
+  ],
+  "viver": "Pergunte-se: se alguém quisesse saber quem é Jesus olhando para a minha vida, o que veria? Escolha hoje um gesto concreto de cuidado: visite ou telefone para alguém doente ou sozinho; em casa, escute com paciência. No trabalho e no serviço público, atenda com atenção especial quem tem menos voz e menos recursos. Que as obras falem por nós.",
+  "fontes": [
+    {
+      "nome": "Vatican News — Palavra do dia, 16/12/2026",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/16.html"
+    },
+    {
+      "nome": "Dehonianos — Liturgia de 16/12/2026",
+      "url": "https://www.dehonianos.org/liturgia/?mc_id=5980"
+    },
+    {
+      "nome": "Liturgia Diária — CNBB",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br/"
+    }
+  ],
+  "aviso": "A página da CNBB não pôde ser lida hoje; leituras conferidas em duas outras fontes com a data de hoje (o salmo segue o Lecionário, sem segunda confirmação online).",
+  "gerado_em": "2026-12-16T04:48:42-03:00",
+  "audio": "audio/2026-12-16.mp3",
+  "audio_duracao": "3:00"
+}

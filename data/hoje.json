@@ -1,49 +1,49 @@
 {
-  "data": "2026-12-16",
-  "data_extenso": "Quarta-feira, 16 de dezembro de 2026",
+  "data": "2026-12-17",
+  "data_extenso": "Quinta-feira, 17 de dezembro de 2026",
   "tempo": "3ª semana do Advento",
   "ano": "Ano B",
-  "celebracao": "Quarta-feira da 3ª semana do Advento",
+  "celebracao": "Quinta-feira da 3ª semana do Advento (dia 17 de dezembro)",
   "grau": "Féria",
   "cor": "roxo",
   "leituras": [
     {
       "tipo": "1ª Leitura",
-      "ref": "Is 45,6b-8.18.21b-25",
-      "resumo": "Deus se apresenta como o único Senhor, criador de tudo, e pede que os céus derramem a justiça e a terra faça brotar a salvação. Ele convida todos os povos, até os confins da terra, a se voltarem para Ele e serem salvos."
+      "ref": "Gn 49,2.8-10",
+      "resumo": "No fim da vida, Jacó reúne os filhos e abençoa Judá. Anuncia que dele não faltará quem governe, até que venha aquele a quem os povos prestarão obediência."
     },
     {
       "tipo": "Salmo responsorial",
-      "ref": "Sl 84(85),9ab-10.11-12.13-14",
-      "resumo": "A salvação está perto dos que temem o Senhor: a paz e a justiça se abraçam, a verdade brota da terra e Deus dará o que é bom."
+      "ref": "Sl 71(72),1-2.3-4ab.7-8.17",
+      "resumo": "O salmo pede um rei justo, que defenda os humildes e salve os filhos dos pobres; em seus dias florescerão a justiça e uma paz abundante."
     },
     {
       "tipo": "Evangelho",
-      "ref": "Lc 7,19-23",
-      "resumo": "João Batista manda perguntar se Jesus é aquele que deveria vir. Jesus responde com fatos: cegos veem, coxos andam, doentes são curados e aos pobres é anunciada a Boa Notícia."
+      "ref": "Mt 1,1-17",
+      "resumo": "Mateus apresenta a genealogia de Jesus, de Abraão a Davi, do exílio até José, esposo de Maria. Na lista há santos e pecadores, reis e gente simples, e mulheres estrangeiras: Deus entra na história humana real."
     }
   ],
   "dsi": [
-    "Jesus não se identifica com títulos, mas com obras: \"Ide contar a João o que vistes e ouvistes.\" O sinal do Messias é o cuidado concreto com quem sofre e a Boa Notícia anunciada aos pobres. Daqui nasce a opção preferencial pelos pobres, que não é ideologia, mas o próprio modo de Deus agir. O Compêndio da Doutrina Social da Igreja coloca a dignidade de cada pessoa humana como fundamento de toda a vida social.",
-    "Isaías fala de uma justiça que desce do céu e de uma salvação que brota da terra: a justiça é dom de Deus, mas pede a colaboração humana. Na Caritas in Veritate, Bento XVI recorda que a caridade exige a justiça e se traduz em obras pelo bem comum. Somos chamados a ser sinais, para que outros reconheçam Cristo pelo que fazemos, sobretudo pelos mais frágeis."
+    "Hoje começam as férias maiores do Advento, os dias mais próximos do Natal. A genealogia mostra que Jesus, \"filho de Davi, filho de Abraão\", assumiu uma família, um povo e uma história concreta, com suas luzes e sombras. Ninguém está fora do plano de Deus: cada pessoa tem uma dignidade que não depende de origem, sobrenome ou nacionalidade. A Gaudium et Spes ensina que, pela encarnação, o Filho de Deus se uniu de certo modo a todo ser humano; é a raiz da dignidade da pessoa humana, princípio de toda a Doutrina Social.",
+    "O salmo descreve como Deus quer que se exerça a autoridade: com justiça, protegendo os pobres e promovendo a paz. Toda autoridade é serviço ao bem comum, como recorda o Compêndio da Doutrina Social da Igreja. E a presença de estrangeiras na linhagem de Jesus ecoa o apelo da Fratelli Tutti à fraternidade universal e ao acolhimento de quem vem de fora."
   ],
-  "viver": "Pergunte-se: se alguém quisesse saber quem é Jesus olhando para a minha vida, o que veria? Escolha hoje um gesto concreto de cuidado: visite ou telefone para alguém doente ou sozinho; em casa, escute com paciência. No trabalho e no serviço público, atenda com atenção especial quem tem menos voz e menos recursos. Que as obras falem por nós.",
+  "viver": "Olhe com gratidão para a sua história e a da sua família, sem esconder as fragilidades: Deus escreve também por ali. Em casa, dê um passo de reconciliação com alguém ou com alguma memória difícil. No trabalho e no serviço público, exerça a sua parcela de autoridade como serviço: chame cada pessoa pelo nome, atenda sem distinção e dê atenção especial a quem é mais frágil ou vem de fora.",
   "fontes": [
     {
-      "nome": "Vatican News — Palavra do dia, 16/12/2026",
-      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/16.html"
+      "nome": "Vatican News — Palavra do dia, 17/12/2026",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/17.html"
     },
     {
-      "nome": "Dehonianos — Liturgia de 16/12/2026",
-      "url": "https://www.dehonianos.org/liturgia/?mc_id=5980"
+      "nome": "Arautos do Evangelho — Liturgia Diária, 17/12/2026",
+      "url": "https://www.arautos.org/liturgia-diaria"
     },
     {
       "nome": "Liturgia Diária — CNBB",
       "url": "https://liturgiadiaria.edicoescnbb.com.br/"
     }
   ],
-  "aviso": "A página da CNBB não pôde ser lida hoje; leituras conferidas em duas outras fontes com a data de hoje (o salmo segue o Lecionário, sem segunda confirmação online).",
-  "gerado_em": "2026-12-16T04:48:42-03:00",
-  "audio": "audio/2026-12-16.mp3",
-  "audio_duracao": "3:00"
+  "aviso": "A página da CNBB não pôde ser lida hoje; leituras conferidas em duas outras fontes com a data de hoje.",
+  "gerado_em": "2026-12-17T04:48:35-03:00",
+  "audio": "audio/2026-12-17.mp3",
+  "audio_duracao": "2:57"
 }

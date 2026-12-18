@@ -1,49 +1,53 @@
 {
-  "data": "2026-12-17",
-  "data_extenso": "Quinta-feira, 17 de dezembro de 2026",
+  "data": "2026-12-18",
+  "data_extenso": "Sexta-feira, 18 de dezembro de 2026",
   "tempo": "3ª semana do Advento",
   "ano": "Ano B",
-  "celebracao": "Quinta-feira da 3ª semana do Advento (dia 17 de dezembro)",
+  "celebracao": "Sexta-feira da 3ª semana do Advento (dia 18 de dezembro)",
   "grau": "Féria",
   "cor": "roxo",
   "leituras": [
     {
       "tipo": "1ª Leitura",
-      "ref": "Gn 49,2.8-10",
-      "resumo": "No fim da vida, Jacó reúne os filhos e abençoa Judá. Anuncia que dele não faltará quem governe, até que venha aquele a quem os povos prestarão obediência."
+      "ref": "Jr 23,5-8",
+      "resumo": "Jeremias anuncia que Deus fará brotar da casa de Davi um rei justo, que governará com sabedoria e fará o direito e a justiça. O povo disperso será reunido e viverá em segurança."
     },
     {
       "tipo": "Salmo responsorial",
-      "ref": "Sl 71(72),1-2.3-4ab.7-8.17",
-      "resumo": "O salmo pede um rei justo, que defenda os humildes e salve os filhos dos pobres; em seus dias florescerão a justiça e uma paz abundante."
+      "ref": "Sl 71(72),1-2.12-13.18-19",
+      "resumo": "Oração por um rei que defenda o pobre que clama e o fraco sem amparo, para que a justiça e a paz floresçam em seus dias."
     },
     {
       "tipo": "Evangelho",
-      "ref": "Mt 1,1-17",
-      "resumo": "Mateus apresenta a genealogia de Jesus, de Abraão a Davi, do exílio até José, esposo de Maria. Na lista há santos e pecadores, reis e gente simples, e mulheres estrangeiras: Deus entra na história humana real."
+      "ref": "Mt 1,18-24",
+      "resumo": "José, homem justo, decide deixar Maria em segredo para não expô-la. Em sonho, o anjo revela que o filho vem do Espírito Santo e se chamará Jesus; José obedece e acolhe Maria. É o \"Deus conosco\"."
     }
   ],
   "dsi": [
-    "Hoje começam as férias maiores do Advento, os dias mais próximos do Natal. A genealogia mostra que Jesus, \"filho de Davi, filho de Abraão\", assumiu uma família, um povo e uma história concreta, com suas luzes e sombras. Ninguém está fora do plano de Deus: cada pessoa tem uma dignidade que não depende de origem, sobrenome ou nacionalidade. A Gaudium et Spes ensina que, pela encarnação, o Filho de Deus se uniu de certo modo a todo ser humano; é a raiz da dignidade da pessoa humana, princípio de toda a Doutrina Social.",
-    "O salmo descreve como Deus quer que se exerça a autoridade: com justiça, protegendo os pobres e promovendo a paz. Toda autoridade é serviço ao bem comum, como recorda o Compêndio da Doutrina Social da Igreja. E a presença de estrangeiras na linhagem de Jesus ecoa o apelo da Fratelli Tutti à fraternidade universal e ao acolhimento de quem vem de fora."
+    "As leituras mostram que a justiça de Deus tem endereço: os pobres, os fracos, os que não têm quem os defenda. O rei esperado não governa para si, mas para o bem de todos. Toda autoridade, na família, na empresa ou no Estado, existe para servir ao bem comum e não a interesses particulares, como ensinam a Gaudium et Spes e o Compêndio da Doutrina Social da Igreja. A opção preferencial pelos pobres é o critério que verifica se o poder é exercido segundo o coração de Deus.",
+    "José é o justo que não se prende à letra fria da lei: protege a dignidade e a reputação de Maria antes mesmo de entender tudo, depois escuta Deus e assume com coragem a responsabilidade por uma família frágil. Trabalhador de Nazaré, sustentou a Sagrada Família com o próprio ofício, sinal da dignidade do trabalho. Nele, a justiça se une à misericórdia e ao cuidado concreto de quem está vulnerável, como pede o Papa Francisco na Fratelli Tutti."
   ],
-  "viver": "Olhe com gratidão para a sua história e a da sua família, sem esconder as fragilidades: Deus escreve também por ali. Em casa, dê um passo de reconciliação com alguém ou com alguma memória difícil. No trabalho e no serviço público, exerça a sua parcela de autoridade como serviço: chame cada pessoa pelo nome, atenda sem distinção e dê atenção especial a quem é mais frágil ou vem de fora.",
+  "viver": "Antes de julgar alguém, faça como José: busque compreender e proteja a reputação do outro. Em casa, assuma com carinho uma responsabilidade que vinha adiando. No trabalho, e especialmente no serviço público, atenda hoje com prioridade e paciência quem tem menos voz ou menos recursos, lembrando que cada decisão administrativa toca a vida de pessoas reais.",
   "fontes": [
     {
-      "nome": "Vatican News — Palavra do dia, 17/12/2026",
-      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/17.html"
+      "nome": "Diocese de Uberlândia — Liturgia do dia, 18/12/2026",
+      "url": "https://diocesedeuberlandia.org.br/liturgia/2026-12-18/"
     },
     {
-      "nome": "Arautos do Evangelho — Liturgia Diária, 17/12/2026",
-      "url": "https://www.arautos.org/liturgia-diaria"
+      "nome": "Vatican News — Palavra do dia, 18/12/2026",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/18.html"
+    },
+    {
+      "nome": "Biblioteca Católica — Liturgia Diária, 18/12/2026",
+      "url": "https://bibliotecacatolica.com.br/capela/liturgiadiaria/2026-12-18"
     },
     {
       "nome": "Liturgia Diária — CNBB",
       "url": "https://liturgiadiaria.edicoescnbb.com.br/"
     }
   ],
-  "aviso": "A página da CNBB não pôde ser lida hoje; leituras conferidas em duas outras fontes com a data de hoje.",
-  "gerado_em": "2026-12-17T04:48:35-03:00",
-  "audio": "audio/2026-12-17.mp3",
-  "audio_duracao": "2:57"
+  "aviso": "A página da CNBB não pôde ser lida hoje; leituras conferidas em três outras fontes com a data de hoje.",
+  "gerado_em": "2026-12-18T04:48:32-03:00",
+  "audio": "audio/2026-12-18.mp3",
+  "audio_duracao": "3:02"
 }

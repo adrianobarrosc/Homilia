@@ -1,0 +1,49 @@
+{
+  "data": "2026-12-19",
+  "data_extenso": "Sábado, 19 de dezembro de 2026",
+  "tempo": "3ª semana do Advento",
+  "ano": "Ano B",
+  "celebracao": "Sábado da 3ª semana do Advento (dia 19 de dezembro)",
+  "grau": "Féria",
+  "cor": "roxo",
+  "leituras": [
+    {
+      "tipo": "1ª Leitura",
+      "ref": "Jz 13,2-7.24-25a",
+      "resumo": "Um anjo anuncia à esposa de Manué, que era estéril, que ela terá um filho consagrado a Deus desde o ventre. Nasce Sansão, que começará a libertar Israel, e o Espírito do Senhor passa a agir nele."
+    },
+    {
+      "tipo": "Salmo responsorial",
+      "ref": "Sl 70(71),3-4a.5-6ab.16-17",
+      "resumo": "O fiel reconhece que Deus é seu apoio desde o seio materno e pede que sua boca se encha de louvor para cantar a glória do Senhor."
+    },
+    {
+      "tipo": "Evangelho",
+      "ref": "Lc 1,5-25",
+      "resumo": "No templo, o anjo Gabriel anuncia a Zacarias que Isabel, idosa e estéril, dará à luz João, que preparará o povo para o Senhor. Zacarias duvida e fica mudo até o cumprimento da promessa; Isabel louva a Deus, que tirou dela a humilhação."
+    }
+  ],
+  "dsi": [
+    "As leituras mostram que Deus age justamente onde parecia não haver futuro: mulheres tidas como sem esperança tornam-se portadoras da promessa, e as crianças são conhecidas e chamadas por Deus desde o ventre materno. Esse é o fundamento da Doutrina Social da Igreja: a dignidade inviolável de toda pessoa humana, em todas as fases da vida, que a Gaudium et Spes e o Compêndio da Doutrina Social da Igreja colocam como princípio de toda a vida social.",
+    "Isabel agradece porque Deus tirou dela a humilhação diante dos outros. A sociedade tende a descartar quem não produz, quem envelhece ou não corresponde às expectativas, a cultura do descarte que o Papa Francisco denuncia na Fratelli Tutti. O bem comum e a solidariedade exigem que ninguém seja deixado à margem, e a mudez de Zacarias lembra que a escuta silenciosa e confiante precede a palavra justa."
+  ],
+  "viver": "Em casa, dedique tempo a um idoso da família e escute suas histórias com paciência; acolha com alegria a vida que chega e apoie quem espera um filho ou deseja tê-lo. No trabalho, e especialmente no serviço público, trate com atenção quem costuma ser ignorado, como o idoso na fila ou a pessoa com dificuldade. Antes de responder com pressa, faça um momento de silêncio e escuta.",
+  "fontes": [
+    {
+      "nome": "Vatican News — Palavra do dia, 19/12/2026",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/19.html"
+    },
+    {
+      "nome": "Mundo dos Católicos — Liturgia Diária, 19/12/2026",
+      "url": "https://www.mundodoscatolicos.com.br/liturgia-diaria/3a-semana-do-advento-sabado-19-12-2026/"
+    },
+    {
+      "nome": "Liturgia Diária — CNBB",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br/"
+    }
+  ],
+  "aviso": "A página da CNBB não pôde ser lida hoje; leituras conferidas em duas outras fontes com a data de hoje.",
+  "gerado_em": "2026-12-19T04:48:45-03:00",
+  "audio": "audio/2026-12-19.mp3",
+  "audio_duracao": "2:45"
+}

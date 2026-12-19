@@ -1,53 +1,49 @@
 {
-  "data": "2026-12-18",
-  "data_extenso": "Sexta-feira, 18 de dezembro de 2026",
+  "data": "2026-12-19",
+  "data_extenso": "Sábado, 19 de dezembro de 2026",
   "tempo": "3ª semana do Advento",
   "ano": "Ano B",
-  "celebracao": "Sexta-feira da 3ª semana do Advento (dia 18 de dezembro)",
+  "celebracao": "Sábado da 3ª semana do Advento (dia 19 de dezembro)",
   "grau": "Féria",
   "cor": "roxo",
   "leituras": [
     {
       "tipo": "1ª Leitura",
-      "ref": "Jr 23,5-8",
-      "resumo": "Jeremias anuncia que Deus fará brotar da casa de Davi um rei justo, que governará com sabedoria e fará o direito e a justiça. O povo disperso será reunido e viverá em segurança."
+      "ref": "Jz 13,2-7.24-25a",
+      "resumo": "Um anjo anuncia à esposa de Manué, que era estéril, que ela terá um filho consagrado a Deus desde o ventre. Nasce Sansão, que começará a libertar Israel, e o Espírito do Senhor passa a agir nele."
     },
     {
       "tipo": "Salmo responsorial",
-      "ref": "Sl 71(72),1-2.12-13.18-19",
-      "resumo": "Oração por um rei que defenda o pobre que clama e o fraco sem amparo, para que a justiça e a paz floresçam em seus dias."
+      "ref": "Sl 70(71),3-4a.5-6ab.16-17",
+      "resumo": "O fiel reconhece que Deus é seu apoio desde o seio materno e pede que sua boca se encha de louvor para cantar a glória do Senhor."
     },
     {
       "tipo": "Evangelho",
-      "ref": "Mt 1,18-24",
-      "resumo": "José, homem justo, decide deixar Maria em segredo para não expô-la. Em sonho, o anjo revela que o filho vem do Espírito Santo e se chamará Jesus; José obedece e acolhe Maria. É o \"Deus conosco\"."
+      "ref": "Lc 1,5-25",
+      "resumo": "No templo, o anjo Gabriel anuncia a Zacarias que Isabel, idosa e estéril, dará à luz João, que preparará o povo para o Senhor. Zacarias duvida e fica mudo até o cumprimento da promessa; Isabel louva a Deus, que tirou dela a humilhação."
     }
   ],
   "dsi": [
-    "As leituras mostram que a justiça de Deus tem endereço: os pobres, os fracos, os que não têm quem os defenda. O rei esperado não governa para si, mas para o bem de todos. Toda autoridade, na família, na empresa ou no Estado, existe para servir ao bem comum e não a interesses particulares, como ensinam a Gaudium et Spes e o Compêndio da Doutrina Social da Igreja. A opção preferencial pelos pobres é o critério que verifica se o poder é exercido segundo o coração de Deus.",
-    "José é o justo que não se prende à letra fria da lei: protege a dignidade e a reputação de Maria antes mesmo de entender tudo, depois escuta Deus e assume com coragem a responsabilidade por uma família frágil. Trabalhador de Nazaré, sustentou a Sagrada Família com o próprio ofício, sinal da dignidade do trabalho. Nele, a justiça se une à misericórdia e ao cuidado concreto de quem está vulnerável, como pede o Papa Francisco na Fratelli Tutti."
+    "As leituras mostram que Deus age justamente onde parecia não haver futuro: mulheres tidas como sem esperança tornam-se portadoras da promessa, e as crianças são conhecidas e chamadas por Deus desde o ventre materno. Esse é o fundamento da Doutrina Social da Igreja: a dignidade inviolável de toda pessoa humana, em todas as fases da vida, que a Gaudium et Spes e o Compêndio da Doutrina Social da Igreja colocam como princípio de toda a vida social.",
+    "Isabel agradece porque Deus tirou dela a humilhação diante dos outros. A sociedade tende a descartar quem não produz, quem envelhece ou não corresponde às expectativas, a cultura do descarte que o Papa Francisco denuncia na Fratelli Tutti. O bem comum e a solidariedade exigem que ninguém seja deixado à margem, e a mudez de Zacarias lembra que a escuta silenciosa e confiante precede a palavra justa."
   ],
-  "viver": "Antes de julgar alguém, faça como José: busque compreender e proteja a reputação do outro. Em casa, assuma com carinho uma responsabilidade que vinha adiando. No trabalho, e especialmente no serviço público, atenda hoje com prioridade e paciência quem tem menos voz ou menos recursos, lembrando que cada decisão administrativa toca a vida de pessoas reais.",
+  "viver": "Em casa, dedique tempo a um idoso da família e escute suas histórias com paciência; acolha com alegria a vida que chega e apoie quem espera um filho ou deseja tê-lo. No trabalho, e especialmente no serviço público, trate com atenção quem costuma ser ignorado, como o idoso na fila ou a pessoa com dificuldade. Antes de responder com pressa, faça um momento de silêncio e escuta.",
   "fontes": [
     {
-      "nome": "Diocese de Uberlândia — Liturgia do dia, 18/12/2026",
-      "url": "https://diocesedeuberlandia.org.br/liturgia/2026-12-18/"
+      "nome": "Vatican News — Palavra do dia, 19/12/2026",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/19.html"
     },
     {
-      "nome": "Vatican News — Palavra do dia, 18/12/2026",
-      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/18.html"
-    },
-    {
-      "nome": "Biblioteca Católica — Liturgia Diária, 18/12/2026",
-      "url": "https://bibliotecacatolica.com.br/capela/liturgiadiaria/2026-12-18"
+      "nome": "Mundo dos Católicos — Liturgia Diária, 19/12/2026",
+      "url": "https://www.mundodoscatolicos.com.br/liturgia-diaria/3a-semana-do-advento-sabado-19-12-2026/"
     },
     {
       "nome": "Liturgia Diária — CNBB",
       "url": "https://liturgiadiaria.edicoescnbb.com.br/"
     }
   ],
-  "aviso": "A página da CNBB não pôde ser lida hoje; leituras conferidas em três outras fontes com a data de hoje.",
-  "gerado_em": "2026-12-18T04:48:32-03:00",
-  "audio": "audio/2026-12-18.mp3",
-  "audio_duracao": "3:02"
+  "aviso": "A página da CNBB não pôde ser lida hoje; leituras conferidas em duas outras fontes com a data de hoje.",
+  "gerado_em": "2026-12-19T04:48:45-03:00",
+  "audio": "audio/2026-12-19.mp3",
+  "audio_duracao": "2:45"
 }

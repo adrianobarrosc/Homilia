@@ -1,0 +1,54 @@
+{
+  "data": "2026-12-20",
+  "data_extenso": "Domingo, 20 de dezembro de 2026",
+  "tempo": "4ª semana do Advento",
+  "ano": "Ano B",
+  "celebracao": "4º Domingo do Advento",
+  "grau": "Domingo",
+  "cor": "roxo",
+  "leituras": [
+    {
+      "tipo": "1ª Leitura",
+      "ref": "2Sm 7,1-5.8b-12.14a.16",
+      "resumo": "Davi deseja construir uma casa para a Arca de Deus, mas o Senhor, pelo profeta Natã, inverte a proposta: é Ele quem dará a Davi uma casa, isto é, uma descendência e um reino estáveis para sempre."
+    },
+    {
+      "tipo": "Salmo responsorial",
+      "ref": "Sl 88(89),2-3.4-5.27.29",
+      "resumo": "O salmista canta sem fim o amor e a fidelidade do Senhor, que firmou uma aliança perpétua com Davi, seu escolhido."
+    },
+    {
+      "tipo": "2ª Leitura",
+      "ref": "Rm 16,25-27",
+      "resumo": "Paulo dá glória a Deus pelo mistério mantido em silêncio por séculos e agora manifestado a todas as nações, para que cheguem à obediência da fé."
+    },
+    {
+      "tipo": "Evangelho",
+      "ref": "Lc 1,26-38",
+      "resumo": "Em Nazaré, o anjo Gabriel anuncia a Maria que ela conceberá, pelo Espírito Santo, o Filho do Altíssimo, herdeiro do trono de Davi. Maria pergunta, escuta e responde: \"Eis a serva do Senhor\"."
+    }
+  ],
+  "dsi": [
+    "Deus não precisa da casa que Davi quer erguer: Ele mesmo vem habitar no meio do seu povo, e escolhe fazê-lo não num palácio, mas na casa simples de uma jovem de uma aldeia sem prestígio. Aí está a raiz da opção preferencial pelos pobres e da dignidade de toda pessoa humana, que o Compêndio da Doutrina Social da Igreja apresenta como fundamento de todos os demais princípios. A promessa de uma \"casa\" recorda também que toda família tem direito a um lar digno.",
+    "O sim de Maria mostra um Deus que não impõe, mas convida e espera uma resposta livre. Isso ilumina o princípio da participação: o bem comum se constrói com pessoas que escutam, dialogam e assumem sua parte. Como ensina a Gaudium et Spes, as alegrias e esperanças, as tristezas e angústias dos pobres são também as dos discípulos de Cristo."
+  ],
+  "viver": "Nesta reta final antes do Natal, abra espaço para quem está sozinho: um convite, uma visita, um telefonema. Em família, troque um pouco da correria das compras por um momento de oração e escuta. No trabalho e no serviço público, diga o seu sim ao que é justo: atenda com cuidado quem mais precisa, especialmente quem busca moradia, saúde ou assistência.",
+  "fontes": [
+    {
+      "nome": "Mundo dos Católicos — Liturgia Diária, 20/12/2026",
+      "url": "https://www.mundodoscatolicos.com.br/liturgia-diaria/4o-domingo-do-advento-20-12-2026/"
+    },
+    {
+      "nome": "Vatican News — Palavra do dia, 20/12/2026",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/20.html"
+    },
+    {
+      "nome": "Liturgia Diária — CNBB",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br/"
+    }
+  ],
+  "aviso": "A página da CNBB não pôde ser lida hoje; leituras conferidas em duas outras fontes com a data de hoje.",
+  "gerado_em": "2026-12-20T04:48:36-03:00",
+  "audio": "audio/2026-12-20.mp3",
+  "audio_duracao": "2:44"
+}

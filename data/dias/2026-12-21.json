@@ -1,0 +1,49 @@
+{
+  "data": "2026-12-21",
+  "data_extenso": "Segunda-feira, 21 de dezembro de 2026",
+  "tempo": "4ª semana do Advento",
+  "ano": "Ano B",
+  "celebracao": "Segunda-feira da 4ª semana do Advento (dia 21 de dezembro)",
+  "grau": "Féria",
+  "cor": "roxo",
+  "leituras": [
+    {
+      "tipo": "1ª Leitura",
+      "ref": "Ct 2,8-14 (ou Sf 3,14-18a)",
+      "resumo": "O amado vem saltando pelos montes e chama a amada a se levantar: o inverno passou e chegou o tempo das flores e do encontro. Na alternativa, Sofonias convida Jerusalém a exultar, porque o Senhor está no meio dela."
+    },
+    {
+      "tipo": "Salmo responsorial",
+      "ref": "Sl 32(33),2-3.11-12.20-21",
+      "resumo": "Canto de alegria: feliz o povo que tem o Senhor por seu Deus, nosso auxílio e nosso escudo."
+    },
+    {
+      "tipo": "Evangelho",
+      "ref": "Lc 1,39-45",
+      "resumo": "Maria vai apressada às montanhas de Judá visitar Isabel. A criança salta de alegria no ventre de Isabel, que, cheia do Espírito Santo, reconhece em Maria a mãe do seu Senhor: \"Bendita és tu entre as mulheres\"."
+    }
+  ],
+  "dsi": [
+    "A Visitação é um retrato vivo da solidariedade. Maria, que acaba de receber o anúncio do anjo, não se fecha em si mesma: sai de casa, atravessa a montanha e vai servir uma parente idosa e grávida. O Magistério ensina que a solidariedade não é um sentimento vago, mas a determinação firme e perseverante de se empenhar pelo bem comum, pelo bem de todos e de cada um (Sollicitudo Rei Socialis, 38).",
+    "O primeiro a reconhecer o Senhor é uma criança ainda no ventre. Isso recorda a dignidade de toda vida humana, desde a concepção, fundamento de todos os princípios da Doutrina Social, e o valor de quem a sociedade costuma esquecer: gestantes, idosos e pobres. A Fratelli Tutti pede exatamente essa proximidade do bom samaritano com quem está à beira do caminho."
+  ],
+  "viver": "Faça hoje uma visita, presencial ou por telefone, a um parente idoso, a alguém doente ou a uma mãe que espera um filho. Em família, ajude sem esperar ser chamado. No trabalho e no serviço público, tenha a pressa boa de Maria: não deixe ninguém esperando sem necessidade, sobretudo quem é mais frágil.",
+  "fontes": [
+    {
+      "nome": "Ora et Labora — Liturgia de 21/12/2026",
+      "url": "https://oraetlabora.com.br/calendario/2026-12-21"
+    },
+    {
+      "nome": "Portal Kairós — Liturgia de dezembro de 2026",
+      "url": "https://portalkairos.org/liturgia-dezembro-2026/"
+    },
+    {
+      "nome": "Liturgia Diária — CNBB",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br/"
+    }
+  ],
+  "aviso": "A página da CNBB não pôde ser lida hoje; leituras conferidas em duas outras fontes com a data de hoje. Comemoração facultativa de São Pedro Canísio.",
+  "gerado_em": "2026-12-21T04:48:49-03:00",
+  "audio": "audio/2026-12-21.mp3",
+  "audio_duracao": "2:59"
+}

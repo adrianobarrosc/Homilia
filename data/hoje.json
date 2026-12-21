@@ -1,54 +1,49 @@
 {
-  "data": "2026-12-20",
-  "data_extenso": "Domingo, 20 de dezembro de 2026",
+  "data": "2026-12-21",
+  "data_extenso": "Segunda-feira, 21 de dezembro de 2026",
   "tempo": "4ª semana do Advento",
   "ano": "Ano B",
-  "celebracao": "4º Domingo do Advento",
-  "grau": "Domingo",
+  "celebracao": "Segunda-feira da 4ª semana do Advento (dia 21 de dezembro)",
+  "grau": "Féria",
   "cor": "roxo",
   "leituras": [
     {
       "tipo": "1ª Leitura",
-      "ref": "2Sm 7,1-5.8b-12.14a.16",
-      "resumo": "Davi deseja construir uma casa para a Arca de Deus, mas o Senhor, pelo profeta Natã, inverte a proposta: é Ele quem dará a Davi uma casa, isto é, uma descendência e um reino estáveis para sempre."
+      "ref": "Ct 2,8-14 (ou Sf 3,14-18a)",
+      "resumo": "O amado vem saltando pelos montes e chama a amada a se levantar: o inverno passou e chegou o tempo das flores e do encontro. Na alternativa, Sofonias convida Jerusalém a exultar, porque o Senhor está no meio dela."
     },
     {
       "tipo": "Salmo responsorial",
-      "ref": "Sl 88(89),2-3.4-5.27.29",
-      "resumo": "O salmista canta sem fim o amor e a fidelidade do Senhor, que firmou uma aliança perpétua com Davi, seu escolhido."
-    },
-    {
-      "tipo": "2ª Leitura",
-      "ref": "Rm 16,25-27",
-      "resumo": "Paulo dá glória a Deus pelo mistério mantido em silêncio por séculos e agora manifestado a todas as nações, para que cheguem à obediência da fé."
+      "ref": "Sl 32(33),2-3.11-12.20-21",
+      "resumo": "Canto de alegria: feliz o povo que tem o Senhor por seu Deus, nosso auxílio e nosso escudo."
     },
     {
       "tipo": "Evangelho",
-      "ref": "Lc 1,26-38",
-      "resumo": "Em Nazaré, o anjo Gabriel anuncia a Maria que ela conceberá, pelo Espírito Santo, o Filho do Altíssimo, herdeiro do trono de Davi. Maria pergunta, escuta e responde: \"Eis a serva do Senhor\"."
+      "ref": "Lc 1,39-45",
+      "resumo": "Maria vai apressada às montanhas de Judá visitar Isabel. A criança salta de alegria no ventre de Isabel, que, cheia do Espírito Santo, reconhece em Maria a mãe do seu Senhor: \"Bendita és tu entre as mulheres\"."
     }
   ],
   "dsi": [
-    "Deus não precisa da casa que Davi quer erguer: Ele mesmo vem habitar no meio do seu povo, e escolhe fazê-lo não num palácio, mas na casa simples de uma jovem de uma aldeia sem prestígio. Aí está a raiz da opção preferencial pelos pobres e da dignidade de toda pessoa humana, que o Compêndio da Doutrina Social da Igreja apresenta como fundamento de todos os demais princípios. A promessa de uma \"casa\" recorda também que toda família tem direito a um lar digno.",
-    "O sim de Maria mostra um Deus que não impõe, mas convida e espera uma resposta livre. Isso ilumina o princípio da participação: o bem comum se constrói com pessoas que escutam, dialogam e assumem sua parte. Como ensina a Gaudium et Spes, as alegrias e esperanças, as tristezas e angústias dos pobres são também as dos discípulos de Cristo."
+    "A Visitação é um retrato vivo da solidariedade. Maria, que acaba de receber o anúncio do anjo, não se fecha em si mesma: sai de casa, atravessa a montanha e vai servir uma parente idosa e grávida. O Magistério ensina que a solidariedade não é um sentimento vago, mas a determinação firme e perseverante de se empenhar pelo bem comum, pelo bem de todos e de cada um (Sollicitudo Rei Socialis, 38).",
+    "O primeiro a reconhecer o Senhor é uma criança ainda no ventre. Isso recorda a dignidade de toda vida humana, desde a concepção, fundamento de todos os princípios da Doutrina Social, e o valor de quem a sociedade costuma esquecer: gestantes, idosos e pobres. A Fratelli Tutti pede exatamente essa proximidade do bom samaritano com quem está à beira do caminho."
   ],
-  "viver": "Nesta reta final antes do Natal, abra espaço para quem está sozinho: um convite, uma visita, um telefonema. Em família, troque um pouco da correria das compras por um momento de oração e escuta. No trabalho e no serviço público, diga o seu sim ao que é justo: atenda com cuidado quem mais precisa, especialmente quem busca moradia, saúde ou assistência.",
+  "viver": "Faça hoje uma visita, presencial ou por telefone, a um parente idoso, a alguém doente ou a uma mãe que espera um filho. Em família, ajude sem esperar ser chamado. No trabalho e no serviço público, tenha a pressa boa de Maria: não deixe ninguém esperando sem necessidade, sobretudo quem é mais frágil.",
   "fontes": [
     {
-      "nome": "Mundo dos Católicos — Liturgia Diária, 20/12/2026",
-      "url": "https://www.mundodoscatolicos.com.br/liturgia-diaria/4o-domingo-do-advento-20-12-2026/"
+      "nome": "Ora et Labora — Liturgia de 21/12/2026",
+      "url": "https://oraetlabora.com.br/calendario/2026-12-21"
     },
     {
-      "nome": "Vatican News — Palavra do dia, 20/12/2026",
-      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/20.html"
+      "nome": "Portal Kairós — Liturgia de dezembro de 2026",
+      "url": "https://portalkairos.org/liturgia-dezembro-2026/"
     },
     {
       "nome": "Liturgia Diária — CNBB",
       "url": "https://liturgiadiaria.edicoescnbb.com.br/"
     }
   ],
-  "aviso": "A página da CNBB não pôde ser lida hoje; leituras conferidas em duas outras fontes com a data de hoje.",
-  "gerado_em": "2026-12-20T04:48:36-03:00",
-  "audio": "audio/2026-12-20.mp3",
-  "audio_duracao": "2:44"
+  "aviso": "A página da CNBB não pôde ser lida hoje; leituras conferidas em duas outras fontes com a data de hoje. Comemoração facultativa de São Pedro Canísio.",
+  "gerado_em": "2026-12-21T04:48:49-03:00",
+  "audio": "audio/2026-12-21.mp3",
+  "audio_duracao": "2:59"
 }

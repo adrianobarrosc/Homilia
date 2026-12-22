@@ -1,0 +1,49 @@
+{
+  "data": "2026-12-22",
+  "data_extenso": "Terça-feira, 22 de dezembro de 2026",
+  "tempo": "4ª semana do Advento",
+  "ano": "Ano B",
+  "celebracao": "Terça-feira da 4ª semana do Advento (dia 22 de dezembro)",
+  "grau": "Féria",
+  "cor": "roxo",
+  "leituras": [
+    {
+      "tipo": "1ª Leitura",
+      "ref": "1Sm 1,24-28",
+      "resumo": "Ana leva ao templo de Silo o menino Samuel, fruto de sua oração. Ela devolve ao Senhor o filho recebido como dom e o consagra ao serviço de Deus por toda a vida."
+    },
+    {
+      "tipo": "Salmo responsorial",
+      "ref": "1Sm 2,1.4-5.6-7.8abcd",
+      "resumo": "O cântico de Ana exulta no Senhor, que abate os orgulhosos, ergue os fracos, sacia os famintos e levanta o pobre do pó."
+    },
+    {
+      "tipo": "Evangelho",
+      "ref": "Lc 1,46-56",
+      "resumo": "Na casa de Isabel, Maria canta o Magnificat: louva a Deus, que \"olhou para a humildade de sua serva\", dispersa os soberbos, eleva os humildes e enche de bens os famintos. Maria fica cerca de três meses com Isabel."
+    }
+  ],
+  "dsi": [
+    "Os cânticos de Ana e de Maria revelam um Deus que inverte a lógica do poder: não se impressiona com riqueza ou prestígio, mas se inclina para quem está embaixo. Daí brota a opção preferencial pelos pobres, que o Magistério apresenta não como ideologia nem exclusão de alguém, mas como forma primordial de viver a caridade cristã e de olhar o mundo com os olhos de Deus, começando por quem mais sofre (Compêndio da Doutrina Social da Igreja; Evangelii Gaudium).",
+    "O Magnificat ilumina também a destinação universal dos bens: a criação é para todos, e quando poucos acumulam enquanto muitos passam fome, algo se afasta do plano de Deus. Fratelli Tutti recorda que a propriedade privada tem uma função social e está subordinada ao bem comum. E Ana acrescenta uma lição de gratuidade: tudo o que temos, até os filhos e os talentos, é dom recebido para ser posto a serviço."
+  ],
+  "viver": "Na correria do fim de ano, reserve um momento para agradecer, como Maria, as graças recebidas. Em família, combinem um gesto concreto de partilha neste Natal com alguém sozinho ou em necessidade. No trabalho, especialmente no serviço público, atenda cada pessoa com a mesma dignidade, sem distinção de posição ou influência, e dê atenção especial a quem tem menos voz.",
+  "fontes": [
+    {
+      "nome": "Vatican News – Palavra do Dia (22/12/2026)",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/22.html"
+    },
+    {
+      "nome": "Catholic Readings – 22/12/2026",
+      "url": "https://catholicreadings.org/2212202-6/"
+    },
+    {
+      "nome": "Liturgia Diária – CNBB",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br/"
+    }
+  ],
+  "aviso": "A página da CNBB não carregou nesta consulta; dados conferidos no Vatican News e no Catholic Readings.",
+  "gerado_em": "2026-12-22T04:48:54-03:00",
+  "audio": "audio/2026-12-22.mp3",
+  "audio_duracao": "3:14"
+}

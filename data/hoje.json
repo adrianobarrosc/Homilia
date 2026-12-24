@@ -1,49 +1,49 @@
 {
-  "data": "2026-12-23",
-  "data_extenso": "Quarta-feira, 23 de dezembro de 2026",
+  "data": "2026-12-24",
+  "data_extenso": "Quinta-feira, 24 de dezembro de 2026",
   "tempo": "4ª semana do Advento",
   "ano": "Ano B",
-  "celebracao": "Quarta-feira da 4ª semana do Advento (dia 23 de dezembro)",
+  "celebracao": "Quinta-feira da 4ª semana do Advento (dia 24 de dezembro, missa da manhã)",
   "grau": "Féria",
   "cor": "roxo",
   "leituras": [
     {
       "tipo": "1ª Leitura",
-      "ref": "Ml 3,1-4.23-24",
-      "resumo": "Deus promete enviar um mensageiro que prepare o caminho do Senhor. Ele vem purificar o povo e reconciliar o coração dos pais com os filhos."
+      "ref": "2Sm 7,1-5.8b-12.14a.16",
+      "resumo": "Davi quer construir uma casa para Deus, mas o Senhor, pelo profeta Natã, inverte o plano: é Ele quem dará a Davi uma casa, uma descendência e um reino que durará para sempre."
     },
     {
       "tipo": "Salmo responsorial",
-      "ref": "Sl 24(25),4-5ab.8-9.10.14",
-      "resumo": "Pedimos que Deus nos ensine os seus caminhos; o Senhor é bom e reto e guia os humildes na justiça."
+      "ref": "Sl 88(89),2-3.4-5.27.29",
+      "resumo": "Cantamos o amor fiel do Senhor, que não revoga a aliança feita com o seu servo."
     },
     {
       "tipo": "Evangelho",
-      "ref": "Lc 1,57-66",
-      "resumo": "Nasce João Batista e a vizinhança se alegra com Isabel. Zacarias confirma por escrito: \"João é o seu nome\"; recupera a fala e louva a Deus, e todos se perguntam o que será o menino."
+      "ref": "Lc 1,67-79",
+      "resumo": "Cheio do Espírito Santo, Zacarias bendiz a Deus que visitou e libertou o seu povo. O menino João irá à frente do Senhor, e o \"sol que nasce do alto\" virá iluminar os que vivem nas trevas e guiar nossos passos no caminho da paz."
     }
   ],
   "dsi": [
-    "O nascimento de João recorda que cada vida humana é dom de Deus e traz uma missão. A dignidade da pessoa não depende do que ela produz nem de quem a reconhece. Isabel, idosa e antes humilhada pela esterilidade, é cercada por uma comunidade que partilha a sua alegria: isso é solidariedade, fazer da alegria e da dor do outro um assunto nosso.",
-    "Malaquias anuncia um coração convertido, capaz de reconciliar gerações. A Gaudium et Spes chama a família de escola de humanidade, e o bem comum começa nela. Preparar o Natal é também refazer laços rompidos e cuidar dos mais frágeis, sobretudo idosos, crianças e pessoas sozinhas nesta época (cf. Compêndio da Doutrina Social da Igreja, sobre a família)."
+    "Davi quer fazer algo grandioso para Deus, mas o Senhor lembra que tudo começa como dom e fidelidade dele. É uma lição para todo exercício de autoridade: quem governa ou administra não é dono, é servidor do bem comum. O Compêndio da Doutrina Social da Igreja apresenta a autoridade política como serviço, a ser exercido dentro da ordem moral e em favor da pessoa humana.",
+    "O cântico de Zacarias anuncia libertação e paz para quem está na escuridão. A Igreja ensina que a paz é fruto da justiça (Gaudium et Spes) e se constrói com o cuidado concreto dos mais pobres. Nesta véspera de Natal, a opção preferencial pelos pobres pede que pensemos em quem não tem casa, em quem passará a data sozinho, em quem vive esquecido. A Fratelli Tutti convida a uma fraternidade aberta, que não deixa ninguém fora da mesa."
   ],
-  "viver": "Em casa, procure alguém da família com quem a relação esfriou e dê o primeiro passo, com uma ligação ou uma mensagem. No trabalho e no serviço público, seja como Zacarias: fiel à verdade, mesmo quando o costume pede outra coisa, e trate cada pessoa atendida pelo nome, como alguém único. Antes do Natal, visite ou telefone para um idoso que esteja só.",
+  "viver": "Em família, prepare a ceia com simplicidade, reserve um lugar, real ou simbólico, para alguém que estaria sozinho e rezem juntos agradecendo a fidelidade de Deus neste ano. No trabalho e no serviço público, conclua as tarefas de hoje com espírito de servidor, sem pressa e sem descaso: cada atendimento é para uma pessoa concreta. E faça ainda hoje um gesto de partilha com quem mais precisa.",
   "fontes": [
     {
-      "nome": "Vatican News – Palavra do Dia (23/12/2026)",
-      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/23.html"
+      "nome": "Ora et Labora – Calendário litúrgico (24/12/2026)",
+      "url": "https://oraetlabora.com.br/calendario/2026-12-24"
     },
     {
-      "nome": "Revista Arautos – Liturgia diária 23 de dezembro",
-      "url": "https://revista.arautos.org/liturgia-diaria-23-de-dezembro/"
+      "nome": "Vatican News – Palavra do Dia (24/12/2026)",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/24.html"
     },
     {
       "nome": "Liturgia Diária – CNBB",
       "url": "https://liturgiadiaria.edicoescnbb.com.br/"
     }
   ],
-  "aviso": "A página da CNBB não carregou nesta consulta; dados conferidos no Vatican News e na Revista Arautos.",
-  "gerado_em": "2026-12-23T04:48:51-03:00",
-  "audio": "audio/2026-12-23.mp3",
-  "audio_duracao": "3:07"
+  "aviso": "A página da CNBB não carregou nesta consulta; dados conferidos no Ora et Labora e no Vatican News. À noite, a liturgia já é a da Missa da Vigília do Natal do Senhor (branco).",
+  "gerado_em": "2026-12-24T04:48:33-03:00",
+  "audio": "audio/2026-12-24.mp3",
+  "audio_duracao": "2:59"
 }

@@ -1,0 +1,54 @@
+{
+  "data": "2026-12-25",
+  "data_extenso": "Sexta-feira, 25 de dezembro de 2026",
+  "tempo": "Tempo do Natal – Oitava do Natal",
+  "ano": "Ano B",
+  "celebracao": "Natal do Senhor (Missa do dia)",
+  "grau": "Solenidade",
+  "cor": "branco",
+  "leituras": [
+    {
+      "tipo": "1ª Leitura",
+      "ref": "Is 52,7-10",
+      "resumo": "O profeta celebra os passos de quem anuncia a paz e a salvação. O Senhor consola o seu povo, e todos os confins da terra verão a salvação de Deus."
+    },
+    {
+      "tipo": "Salmo responsorial",
+      "ref": "Sl 97(98),1.2-3ab.3cd-4.5-6",
+      "resumo": "Cantamos um canto novo ao Senhor, que manifestou a sua salvação e a sua justiça diante de todas as nações."
+    },
+    {
+      "tipo": "2ª Leitura",
+      "ref": "Hb 1,1-6",
+      "resumo": "Deus, que outrora falou muitas vezes pelos profetas, agora nos fala pelo Filho, resplendor da sua glória e herdeiro de todas as coisas."
+    },
+    {
+      "tipo": "Evangelho",
+      "ref": "Jo 1,1-18",
+      "resumo": "A Palavra eterna, que estava junto de Deus e é Deus, é a luz verdadeira que ilumina todo ser humano. \"E a Palavra se fez carne e habitou entre nós\": nela recebemos graça sobre graça."
+    }
+  ],
+  "dsi": [
+    "O Natal é a raiz mais profunda da dignidade da pessoa humana. Ao fazer-se carne, o Filho de Deus uniu-se, de certo modo, a cada ser humano, como ensina a Gaudium et Spes. Por isso nenhuma vida é descartável: nem a do nascituro, nem a do idoso, nem a do migrante, nem a de quem vive na rua. O Compêndio da Doutrina Social da Igreja coloca essa dignidade como fundamento de todos os demais princípios.",
+    "Deus escolheu nascer pobre, fora da hospedaria. Esse gesto ilumina a opção preferencial pelos pobres e a destinação universal dos bens: o que temos é para ser partilhado. Isaías fala dos mensageiros da paz, e a Igreja recorda que a paz é fruto da justiça e da solidariedade. A Fratelli Tutti nos lembra que somos todos irmãos e que ninguém deve ficar fora da mesa."
+  ],
+  "viver": "Em família, antes do almoço de Natal, leiam juntos o prólogo do Evangelho de João e agradeçam pela luz que veio ao mundo. Lembre-se de quem está sozinho: uma ligação, uma visita ou um prato partilhado já é presépio vivo. Quem trabalha neste feriado, na saúde, na segurança ou no serviço público, pode oferecer o plantão como serviço, atendendo cada pessoa com a delicadeza de quem reconhece nela o rosto de Cristo.",
+  "fontes": [
+    {
+      "nome": "Mundo dos Católicos – Liturgia Diária (25/12/2026)",
+      "url": "https://www.mundodoscatolicos.com.br/liturgia-diaria/natal-de-nosso-senhor-jesus-cristo-solenidade-sexta-feira-25-12-2026/"
+    },
+    {
+      "nome": "Vatican News – Palavra do Dia (25/12/2026)",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/25.html"
+    },
+    {
+      "nome": "Liturgia Diária – CNBB",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br/"
+    }
+  ],
+  "aviso": "A página da CNBB não carregou nesta consulta. O Natal tem várias missas: o resumo segue a Missa do dia. Na Missa da noite: Is 9,1-6; Sl 95(96); Tt 2,11-14; Lc 2,1-14. Na Missa da aurora: Is 62,11-12; Sl 96(97); Tt 3,4-7; Lc 2,15-20.",
+  "gerado_em": "2026-12-25T04:48:55-03:00",
+  "audio": "audio/2026-12-25.mp3",
+  "audio_duracao": "2:59"
+}

@@ -1,0 +1,49 @@
+{
+  "data": "2026-12-26",
+  "data_extenso": "Sábado, 26 de dezembro de 2026",
+  "tempo": "Tempo do Natal – Oitava do Natal",
+  "ano": "Ano B",
+  "celebracao": "Santo Estêvão, primeiro mártir",
+  "grau": "Festa",
+  "cor": "vermelho",
+  "leituras": [
+    {
+      "tipo": "1ª Leitura",
+      "ref": "At 6,8-10; 7,54-59",
+      "resumo": "Estêvão, cheio de graça e de força, fala com uma sabedoria que seus adversários não conseguem contestar. Apedrejado, contempla o céu aberto, entrega o espírito ao Senhor Jesus e perdoa seus algozes."
+    },
+    {
+      "tipo": "Salmo responsorial",
+      "ref": "Sl 30(31)",
+      "resumo": "Oração de confiança de quem entrega a própria vida nas mãos de Deus, certo de sua proteção e salvação."
+    },
+    {
+      "tipo": "Evangelho",
+      "ref": "Mt 10,17-22",
+      "resumo": "Jesus prepara os discípulos para a perseguição por causa do seu nome e promete que o Espírito do Pai falará neles. \"Quem perseverar até o fim, esse será salvo.\""
+    }
+  ],
+  "dsi": [
+    "Um dia depois do Natal, a liturgia mostra que o Menino de Belém pede uma resposta de vida. Estêvão era um dos sete escolhidos para o serviço das mesas, para cuidar das viúvas e dos pobres da comunidade (At 6). O primeiro mártir foi, antes, um servidor da caridade: a fé não se separa do serviço concreto aos mais frágeis, e daí nascem a opção preferencial pelos pobres e a solidariedade, que o Compêndio da Doutrina Social da Igreja apresenta como exigências do próprio Evangelho.",
+    "Estêvão testemunha também a dignidade da pessoa humana e a liberdade de consciência e de religião, que o Concílio Vaticano II defendeu na declaração Dignitatis Humanae. E ele morre perdoando. Na Fratelli Tutti, o Papa Francisco lembra que o perdão não é fraqueza nem esquecimento, mas caminho para a reconciliação e para a paz social: sem ele não se constrói o bem comum."
+  ],
+  "viver": "Reze hoje, pelo nome, por alguém com quem você tem uma mágoa, como Estêvão rezou pelos seus. Em família, prolongue o Natal com um gesto concreto de cuidado com quem está sozinho ou doente. No trabalho, e especialmente no serviço público, atenda cada pessoa com igual atenção, sem favorecimentos, e tenha a coragem serena de dizer a verdade, mesmo quando custa.",
+  "fontes": [
+    {
+      "nome": "Mundo dos Católicos – Liturgia Diária (26/12/2026)",
+      "url": "https://www.mundodoscatolicos.com.br/liturgia-diaria/santo-estevao-protomartir-festa-sabado-26-12-2026/"
+    },
+    {
+      "nome": "Vatican News – Palavra do Dia (26/12/2026)",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/26.html"
+    },
+    {
+      "nome": "Liturgia Diária – CNBB",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br/"
+    }
+  ],
+  "aviso": "",
+  "gerado_em": "2026-12-26T04:48:47-03:00",
+  "audio": "audio/2026-12-26.mp3",
+  "audio_duracao": "2:33"
+}

@@ -1,54 +1,49 @@
 {
-  "data": "2026-12-25",
-  "data_extenso": "Sexta-feira, 25 de dezembro de 2026",
+  "data": "2026-12-26",
+  "data_extenso": "Sábado, 26 de dezembro de 2026",
   "tempo": "Tempo do Natal – Oitava do Natal",
   "ano": "Ano B",
-  "celebracao": "Natal do Senhor (Missa do dia)",
-  "grau": "Solenidade",
-  "cor": "branco",
+  "celebracao": "Santo Estêvão, primeiro mártir",
+  "grau": "Festa",
+  "cor": "vermelho",
   "leituras": [
     {
       "tipo": "1ª Leitura",
-      "ref": "Is 52,7-10",
-      "resumo": "O profeta celebra os passos de quem anuncia a paz e a salvação. O Senhor consola o seu povo, e todos os confins da terra verão a salvação de Deus."
+      "ref": "At 6,8-10; 7,54-59",
+      "resumo": "Estêvão, cheio de graça e de força, fala com uma sabedoria que seus adversários não conseguem contestar. Apedrejado, contempla o céu aberto, entrega o espírito ao Senhor Jesus e perdoa seus algozes."
     },
     {
       "tipo": "Salmo responsorial",
-      "ref": "Sl 97(98),1.2-3ab.3cd-4.5-6",
-      "resumo": "Cantamos um canto novo ao Senhor, que manifestou a sua salvação e a sua justiça diante de todas as nações."
-    },
-    {
-      "tipo": "2ª Leitura",
-      "ref": "Hb 1,1-6",
-      "resumo": "Deus, que outrora falou muitas vezes pelos profetas, agora nos fala pelo Filho, resplendor da sua glória e herdeiro de todas as coisas."
+      "ref": "Sl 30(31)",
+      "resumo": "Oração de confiança de quem entrega a própria vida nas mãos de Deus, certo de sua proteção e salvação."
     },
     {
       "tipo": "Evangelho",
-      "ref": "Jo 1,1-18",
-      "resumo": "A Palavra eterna, que estava junto de Deus e é Deus, é a luz verdadeira que ilumina todo ser humano. \"E a Palavra se fez carne e habitou entre nós\": nela recebemos graça sobre graça."
+      "ref": "Mt 10,17-22",
+      "resumo": "Jesus prepara os discípulos para a perseguição por causa do seu nome e promete que o Espírito do Pai falará neles. \"Quem perseverar até o fim, esse será salvo.\""
     }
   ],
   "dsi": [
-    "O Natal é a raiz mais profunda da dignidade da pessoa humana. Ao fazer-se carne, o Filho de Deus uniu-se, de certo modo, a cada ser humano, como ensina a Gaudium et Spes. Por isso nenhuma vida é descartável: nem a do nascituro, nem a do idoso, nem a do migrante, nem a de quem vive na rua. O Compêndio da Doutrina Social da Igreja coloca essa dignidade como fundamento de todos os demais princípios.",
-    "Deus escolheu nascer pobre, fora da hospedaria. Esse gesto ilumina a opção preferencial pelos pobres e a destinação universal dos bens: o que temos é para ser partilhado. Isaías fala dos mensageiros da paz, e a Igreja recorda que a paz é fruto da justiça e da solidariedade. A Fratelli Tutti nos lembra que somos todos irmãos e que ninguém deve ficar fora da mesa."
+    "Um dia depois do Natal, a liturgia mostra que o Menino de Belém pede uma resposta de vida. Estêvão era um dos sete escolhidos para o serviço das mesas, para cuidar das viúvas e dos pobres da comunidade (At 6). O primeiro mártir foi, antes, um servidor da caridade: a fé não se separa do serviço concreto aos mais frágeis, e daí nascem a opção preferencial pelos pobres e a solidariedade, que o Compêndio da Doutrina Social da Igreja apresenta como exigências do próprio Evangelho.",
+    "Estêvão testemunha também a dignidade da pessoa humana e a liberdade de consciência e de religião, que o Concílio Vaticano II defendeu na declaração Dignitatis Humanae. E ele morre perdoando. Na Fratelli Tutti, o Papa Francisco lembra que o perdão não é fraqueza nem esquecimento, mas caminho para a reconciliação e para a paz social: sem ele não se constrói o bem comum."
   ],
-  "viver": "Em família, antes do almoço de Natal, leiam juntos o prólogo do Evangelho de João e agradeçam pela luz que veio ao mundo. Lembre-se de quem está sozinho: uma ligação, uma visita ou um prato partilhado já é presépio vivo. Quem trabalha neste feriado, na saúde, na segurança ou no serviço público, pode oferecer o plantão como serviço, atendendo cada pessoa com a delicadeza de quem reconhece nela o rosto de Cristo.",
+  "viver": "Reze hoje, pelo nome, por alguém com quem você tem uma mágoa, como Estêvão rezou pelos seus. Em família, prolongue o Natal com um gesto concreto de cuidado com quem está sozinho ou doente. No trabalho, e especialmente no serviço público, atenda cada pessoa com igual atenção, sem favorecimentos, e tenha a coragem serena de dizer a verdade, mesmo quando custa.",
   "fontes": [
     {
-      "nome": "Mundo dos Católicos – Liturgia Diária (25/12/2026)",
-      "url": "https://www.mundodoscatolicos.com.br/liturgia-diaria/natal-de-nosso-senhor-jesus-cristo-solenidade-sexta-feira-25-12-2026/"
+      "nome": "Mundo dos Católicos – Liturgia Diária (26/12/2026)",
+      "url": "https://www.mundodoscatolicos.com.br/liturgia-diaria/santo-estevao-protomartir-festa-sabado-26-12-2026/"
     },
     {
-      "nome": "Vatican News – Palavra do Dia (25/12/2026)",
-      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/25.html"
+      "nome": "Vatican News – Palavra do Dia (26/12/2026)",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/26.html"
     },
     {
       "nome": "Liturgia Diária – CNBB",
       "url": "https://liturgiadiaria.edicoescnbb.com.br/"
     }
   ],
-  "aviso": "A página da CNBB não carregou nesta consulta. O Natal tem várias missas: o resumo segue a Missa do dia. Na Missa da noite: Is 9,1-6; Sl 95(96); Tt 2,11-14; Lc 2,1-14. Na Missa da aurora: Is 62,11-12; Sl 96(97); Tt 3,4-7; Lc 2,15-20.",
-  "gerado_em": "2026-12-25T04:48:55-03:00",
-  "audio": "audio/2026-12-25.mp3",
-  "audio_duracao": "2:59"
+  "aviso": "",
+  "gerado_em": "2026-12-26T04:48:47-03:00",
+  "audio": "audio/2026-12-26.mp3",
+  "audio_duracao": "2:33"
 }

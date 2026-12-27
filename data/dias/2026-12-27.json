@@ -1,0 +1,58 @@
+{
+  "data": "2026-12-27",
+  "data_extenso": "Domingo, 27 de dezembro de 2026",
+  "tempo": "Tempo do Natal – Oitava do Natal",
+  "ano": "Ano B",
+  "celebracao": "Sagrada Família de Jesus, Maria e José",
+  "grau": "Festa",
+  "cor": "branco",
+  "leituras": [
+    {
+      "tipo": "1ª Leitura",
+      "ref": "Eclo 3,3-7.14-17a (ou Gn 15,1-6; 21,1-3)",
+      "resumo": "O sábio ensina que honrar pai e mãe agrada a Deus, expia os pecados e traz bênção. Pede paciência e ternura com os pais na velhice, quando as forças diminuem."
+    },
+    {
+      "tipo": "Salmo responsorial",
+      "ref": "Sl 127(128) (ou Sl 104(105))",
+      "resumo": "Feliz quem teme o Senhor e anda em seus caminhos: o trabalho dá fruto e a família floresce ao redor da mesa."
+    },
+    {
+      "tipo": "2ª Leitura",
+      "ref": "Cl 3,12-21 (ou Hb 11,8.11-12.17-19)",
+      "resumo": "Paulo pede que os cristãos se revistam de compaixão, bondade, humildade e paciência, perdoem-se mutuamente e, acima de tudo, vivam o amor, vínculo da perfeição, também nas relações de casa."
+    },
+    {
+      "tipo": "Evangelho",
+      "ref": "Lc 2,22-40",
+      "resumo": "Maria e José apresentam Jesus no Templo; Simeão e Ana reconhecem nele a salvação esperada, e Simeão anuncia a Maria a espada da dor. Em Nazaré, \"o menino crescia e se fortalecia, cheio de sabedoria\"."
+    }
+  ],
+  "dsi": [
+    "A Doutrina Social da Igreja vê a família como célula primeira e vital da sociedade: é nela que se aprende a dignidade de cada pessoa, a gratuidade e a solidariedade entre as gerações. A Gaudium et Spes a chama de escola de humanidade, e o Compêndio da DSI dedica-lhe um capítulo inteiro. Por isso a sociedade e o Estado devem servir e proteger a família, sem substituí-la naquilo que ela pode fazer: é o princípio da subsidiariedade.",
+    "A Sagrada Família viveu do trabalho de José, conheceu a pobreza e a condição de migrante. Ela nos recorda as famílias que hoje lutam por moradia, trabalho digno e acolhida, destinatárias da opção preferencial pelos pobres. O cuidado com os idosos, pedido pela primeira leitura, é questão de justiça e de bem comum; na Fratelli Tutti, o Papa Francisco denuncia a cultura do descarte que abandona os mais velhos."
+  ],
+  "viver": "Reserve hoje um tempo sem pressa para a família e telefone ou visite um parente idoso. Em casa, ofereça ou peça perdão por alguma mágoa pendente. No trabalho, e especialmente no serviço público, lembre que cada processo, atendimento ou política toca a vida de famílias reais: trate cada pessoa como trataria alguém da sua própria casa.",
+  "fontes": [
+    {
+      "nome": "Mundo dos Católicos – Liturgia Diária (27/12/2026)",
+      "url": "https://www.mundodoscatolicos.com.br/liturgia-diaria/sagrada-familia-de-jesus-maria-e-jose-festa-domingo-27-12-2026/"
+    },
+    {
+      "nome": "Pocket Terço – Liturgia do Dia (27/12/2026)",
+      "url": "https://pocketterco.com.br/liturgia/27/12/2026"
+    },
+    {
+      "nome": "Vatican News – Palavra do Dia (27/12/2026)",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/27.html"
+    },
+    {
+      "nome": "Liturgia Diária – CNBB",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br/"
+    }
+  ],
+  "aviso": "",
+  "gerado_em": "2026-12-27T04:49:13-03:00",
+  "audio": "audio/2026-12-27.mp3",
+  "audio_duracao": "3:34"
+}

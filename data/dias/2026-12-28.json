@@ -1,0 +1,49 @@
+{
+  "data": "2026-12-28",
+  "data_extenso": "Segunda-feira, 28 de dezembro de 2026",
+  "tempo": "Tempo do Natal – Oitava do Natal",
+  "ano": "Ano B",
+  "celebracao": "Santos Inocentes, mártires",
+  "grau": "Festa",
+  "cor": "vermelho",
+  "leituras": [
+    {
+      "tipo": "1ª Leitura",
+      "ref": "1Jo 1,5–2,2",
+      "resumo": "Deus é luz, e nele não há treva. Quem diz estar em comunhão com ele deve caminhar na luz; e, se pecamos, temos junto do Pai um defensor, Jesus Cristo, que nos alcança o perdão."
+    },
+    {
+      "tipo": "Salmo responsorial",
+      "ref": "Sl 123(124),2-3.4-5.7b-8",
+      "resumo": "Se o Senhor não estivesse do nosso lado, teríamos sido engolidos; nossa vida escapou como um pássaro da rede do caçador."
+    },
+    {
+      "tipo": "Evangelho",
+      "ref": "Mt 2,13-18",
+      "resumo": "Avisado em sonho, José foge de noite para o Egito com Maria e o Menino. Herodes, temendo perder o poder, manda matar os meninos de Belém, e cumpre-se a profecia: \"Raquel chora seus filhos\"."
+    }
+  ],
+  "dsi": [
+    "Os Santos Inocentes recordam que toda vida humana tem dignidade inviolável, da concepção ao fim natural. Herodes é a figura do poder que se põe acima da pessoa e sacrifica os pequenos para se conservar. O Compêndio da Doutrina Social da Igreja ensina que a autoridade só é legítima quando serve ao bem comum e protege os mais frágeis. A Sagrada Família, em fuga para o Egito, foi uma família refugiada; na Fratelli Tutti, o Papa Francisco pede acolher, proteger, promover e integrar os migrantes.",
+    "O pranto de Raquel continua hoje nas crianças vítimas da guerra, da fome, da violência, do tráfico e do abandono, e nas vidas não acolhidas. A opção preferencial pelos pobres pede colocar essas crianças no centro das decisões pessoais e públicas. E a primeira leitura lembra que caminhar na luz é viver na verdade, sem ocultar ou tolerar o mal que fere os inocentes."
+  ],
+  "viver": "Reze hoje por uma criança em situação de risco e, se puder, apoie uma obra que cuida da infância ou de famílias refugiadas. Em casa, dê às crianças um tempo de atenção verdadeira, sem telas. No trabalho, e especialmente no serviço público, pergunte-se como cada decisão, procedimento ou orçamento afeta os mais pequenos e quem não tem voz.",
+  "fontes": [
+    {
+      "nome": "Ora et Labora – Calendário litúrgico (28/12/2026)",
+      "url": "https://oraetlabora.com.br/calendario/2026-12-28"
+    },
+    {
+      "nome": "Vatican News – Palavra do Dia (28/12/2026)",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/28.html"
+    },
+    {
+      "nome": "Liturgia Diária – CNBB",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br/"
+    }
+  ],
+  "aviso": "",
+  "gerado_em": "2026-12-28T04:48:35-03:00",
+  "audio": "audio/2026-12-28.mp3",
+  "audio_duracao": "2:52"
+}

@@ -1,41 +1,41 @@
 {
-  "data": "2026-12-28",
-  "data_extenso": "Segunda-feira, 28 de dezembro de 2026",
+  "data": "2026-12-29",
+  "data_extenso": "Terça-feira, 29 de dezembro de 2026",
   "tempo": "Tempo do Natal – Oitava do Natal",
   "ano": "Ano B",
-  "celebracao": "Santos Inocentes, mártires",
-  "grau": "Festa",
-  "cor": "vermelho",
+  "celebracao": "5º dia da Oitava do Natal (memória facultativa de São Tomás Becket, bispo e mártir)",
+  "grau": "Féria",
+  "cor": "branco",
   "leituras": [
     {
       "tipo": "1ª Leitura",
-      "ref": "1Jo 1,5–2,2",
-      "resumo": "Deus é luz, e nele não há treva. Quem diz estar em comunhão com ele deve caminhar na luz; e, se pecamos, temos junto do Pai um defensor, Jesus Cristo, que nos alcança o perdão."
+      "ref": "1Jo 2,3-11",
+      "resumo": "Conhecer a Deus se prova guardando seus mandamentos. Quem diz estar na luz, mas odeia o irmão, ainda anda nas trevas; quem ama o irmão permanece na luz."
     },
     {
       "tipo": "Salmo responsorial",
-      "ref": "Sl 123(124),2-3.4-5.7b-8",
-      "resumo": "Se o Senhor não estivesse do nosso lado, teríamos sido engolidos; nossa vida escapou como um pássaro da rede do caçador."
+      "ref": "Sl 95(96),1-2a.2b-3.5b-6",
+      "resumo": "O céu e a terra são convidados a se alegrar, pois o Senhor vem, e sua glória deve ser anunciada a todos os povos."
     },
     {
       "tipo": "Evangelho",
-      "ref": "Mt 2,13-18",
-      "resumo": "Avisado em sonho, José foge de noite para o Egito com Maria e o Menino. Herodes, temendo perder o poder, manda matar os meninos de Belém, e cumpre-se a profecia: \"Raquel chora seus filhos\"."
+      "ref": "Lc 2,22-35",
+      "resumo": "Maria e José apresentam Jesus no Templo com a oferta dos pobres. Simeão toma o Menino nos braços, reconhece nele a \"luz para iluminar as nações\" e anuncia a Maria que uma espada lhe transpassará a alma."
     }
   ],
   "dsi": [
-    "Os Santos Inocentes recordam que toda vida humana tem dignidade inviolável, da concepção ao fim natural. Herodes é a figura do poder que se põe acima da pessoa e sacrifica os pequenos para se conservar. O Compêndio da Doutrina Social da Igreja ensina que a autoridade só é legítima quando serve ao bem comum e protege os mais frágeis. A Sagrada Família, em fuga para o Egito, foi uma família refugiada; na Fratelli Tutti, o Papa Francisco pede acolher, proteger, promover e integrar os migrantes.",
-    "O pranto de Raquel continua hoje nas crianças vítimas da guerra, da fome, da violência, do tráfico e do abandono, e nas vidas não acolhidas. A opção preferencial pelos pobres pede colocar essas crianças no centro das decisões pessoais e públicas. E a primeira leitura lembra que caminhar na luz é viver na verdade, sem ocultar ou tolerar o mal que fere os inocentes."
+    "São João liga inseparavelmente o amor a Deus e o amor ao irmão: a fé verdadeira se mostra no amor concreto. A Sagrada Família apresenta-se no Templo com a oferta prevista para os pobres; o próprio Deus escolhe a pobreza. Daí nasce a opção preferencial pelos pobres, que o Compêndio da Doutrina Social da Igreja apresenta como critério para as escolhas pessoais e coletivas, e o reconhecimento da dignidade de cada pessoa, sobretudo dos pequenos.",
+    "Simeão proclama que Cristo é luz para todas as nações: ninguém fica de fora da salvação. Isso fundamenta a solidariedade e a fraternidade universal propostas por Francisco na Fratelli Tutti. Caminhar na luz é trabalhar pelo bem comum sem excluir ninguém, superando divisões, rancores e indiferença."
   ],
-  "viver": "Reze hoje por uma criança em situação de risco e, se puder, apoie uma obra que cuida da infância ou de famílias refugiadas. Em casa, dê às crianças um tempo de atenção verdadeira, sem telas. No trabalho, e especialmente no serviço público, pergunte-se como cada decisão, procedimento ou orçamento afeta os mais pequenos e quem não tem voz.",
+  "viver": "Dê hoje um primeiro passo de reconciliação com alguém de quem você se afastou. Em casa, valorize a sabedoria dos mais velhos, como Simeão: ligue ou visite um avô ou parente idoso. No trabalho e no serviço público, atenda cada pessoa com a mesma atenção e respeito, especialmente quem tem menos voz.",
   "fontes": [
     {
-      "nome": "Ora et Labora – Calendário litúrgico (28/12/2026)",
-      "url": "https://oraetlabora.com.br/calendario/2026-12-28"
+      "nome": "Missário – Liturgia Diária (29/12/2026)",
+      "url": "https://www.missario.com.br/liturgias-diarias/ter%C3%A7a-feira---29-de-dezembro-de-2026---5%C2%BA-dia-na-oitava-de-natal---liturgia-di%C3%A1ria/"
     },
     {
-      "nome": "Vatican News – Palavra do Dia (28/12/2026)",
-      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/28.html"
+      "nome": "Vatican News – Palavra do Dia (29/12/2026)",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/29.html"
     },
     {
       "nome": "Liturgia Diária – CNBB",
@@ -43,7 +43,7 @@
     }
   ],
   "aviso": "",
-  "gerado_em": "2026-12-28T04:48:35-03:00",
-  "audio": "audio/2026-12-28.mp3",
-  "audio_duracao": "2:52"
+  "gerado_em": "2026-12-29T04:48:42-03:00",
+  "audio": "audio/2026-12-29.mp3",
+  "audio_duracao": "2:53"
 }

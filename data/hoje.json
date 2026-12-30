@@ -1,49 +1,49 @@
 {
-  "data": "2026-12-29",
-  "data_extenso": "Terça-feira, 29 de dezembro de 2026",
+  "data": "2026-12-30",
+  "data_extenso": "Quarta-feira, 30 de dezembro de 2026",
   "tempo": "Tempo do Natal – Oitava do Natal",
   "ano": "Ano B",
-  "celebracao": "5º dia da Oitava do Natal (memória facultativa de São Tomás Becket, bispo e mártir)",
+  "celebracao": "6º dia da Oitava do Natal",
   "grau": "Féria",
   "cor": "branco",
   "leituras": [
     {
       "tipo": "1ª Leitura",
-      "ref": "1Jo 2,3-11",
-      "resumo": "Conhecer a Deus se prova guardando seus mandamentos. Quem diz estar na luz, mas odeia o irmão, ainda anda nas trevas; quem ama o irmão permanece na luz."
+      "ref": "1Jo 2,12-17",
+      "resumo": "João se dirige a filhos, jovens e pais na fé: seus pecados foram perdoados e venceram o maligno. Pede que não amem o mundo da cobiça e da ostentação, que passa; quem faz a vontade de Deus permanece para sempre."
     },
     {
       "tipo": "Salmo responsorial",
-      "ref": "Sl 95(96),1-2a.2b-3.5b-6",
-      "resumo": "O céu e a terra são convidados a se alegrar, pois o Senhor vem, e sua glória deve ser anunciada a todos os povos."
+      "ref": "Sl 95(96),7-8a.8b-9.10",
+      "resumo": "Todos os povos são chamados a dar glória ao Senhor e a reconhecer que Ele governa o mundo com justiça."
     },
     {
       "tipo": "Evangelho",
-      "ref": "Lc 2,22-35",
-      "resumo": "Maria e José apresentam Jesus no Templo com a oferta dos pobres. Simeão toma o Menino nos braços, reconhece nele a \"luz para iluminar as nações\" e anuncia a Maria que uma espada lhe transpassará a alma."
+      "ref": "Lc 2,36-40",
+      "resumo": "A profetisa Ana, viúva idosa que servia a Deus no Templo com jejuns e orações, louva a Deus e fala do Menino a todos que esperavam a libertação. De volta a Nazaré, Jesus cresce \"cheio de sabedoria; e a graça de Deus estava com ele\"."
     }
   ],
   "dsi": [
-    "São João liga inseparavelmente o amor a Deus e o amor ao irmão: a fé verdadeira se mostra no amor concreto. A Sagrada Família apresenta-se no Templo com a oferta prevista para os pobres; o próprio Deus escolhe a pobreza. Daí nasce a opção preferencial pelos pobres, que o Compêndio da Doutrina Social da Igreja apresenta como critério para as escolhas pessoais e coletivas, e o reconhecimento da dignidade de cada pessoa, sobretudo dos pequenos.",
-    "Simeão proclama que Cristo é luz para todas as nações: ninguém fica de fora da salvação. Isso fundamenta a solidariedade e a fraternidade universal propostas por Francisco na Fratelli Tutti. Caminhar na luz é trabalhar pelo bem comum sem excluir ninguém, superando divisões, rancores e indiferença."
+    "São João adverte contra a cobiça e o orgulho das riquezas, que passam. A Igreja ensina a destinação universal dos bens: a criação foi dada a todos, e a propriedade deve servir ao bem comum, não à ostentação de poucos. Na Laudato Si', Francisco propõe um estilo de vida sóbrio, livre do consumismo, atento à casa comum e aos pobres.",
+    "Ana, viúva e idosa, aparentemente sem importância, é quem anuncia o Salvador: sinal da dignidade inalienável de cada pessoa humana, em qualquer idade. A Fratelli Tutti denuncia a cultura do descarte que afasta os idosos. E a família de Nazaré, onde Jesus cresce, recorda que a família é a primeira escola de fé, de trabalho e de convivência social, como ensina o Compêndio da Doutrina Social da Igreja."
   ],
-  "viver": "Dê hoje um primeiro passo de reconciliação com alguém de quem você se afastou. Em casa, valorize a sabedoria dos mais velhos, como Simeão: ligue ou visite um avô ou parente idoso. No trabalho e no serviço público, atenda cada pessoa com a mesma atenção e respeito, especialmente quem tem menos voz.",
+  "viver": "Visite ou telefone hoje para uma pessoa idosa da família ou da vizinhança e escute-a com calma. Antes das compras e festas de fim de ano, pergunte-se o que é realmente necessário e partilhe algo com quem precisa. No trabalho e no serviço público, atenda com especial paciência quem chega com mais idade ou mais dificuldade.",
   "fontes": [
     {
-      "nome": "Missário – Liturgia Diária (29/12/2026)",
-      "url": "https://www.missario.com.br/liturgias-diarias/ter%C3%A7a-feira---29-de-dezembro-de-2026---5%C2%BA-dia-na-oitava-de-natal---liturgia-di%C3%A1ria/"
+      "nome": "Nossa Sagrada Família – Liturgia Diária (30/12/2026)",
+      "url": "https://nossasagradafamilia.com.br/2026/12/30/liturgia-diaria-30-12-2026/"
     },
     {
-      "nome": "Vatican News – Palavra do Dia (29/12/2026)",
-      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/29.html"
+      "nome": "Vatican News – Palavra do Dia (30/12/2026)",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/30.html"
     },
     {
-      "nome": "Liturgia Diária – CNBB",
+      "nome": "Liturgia Diária CNBB",
       "url": "https://liturgiadiaria.edicoescnbb.com.br/"
     }
   ],
   "aviso": "",
-  "gerado_em": "2026-12-29T04:48:42-03:00",
-  "audio": "audio/2026-12-29.mp3",
-  "audio_duracao": "2:53"
+  "gerado_em": "2026-12-30T04:48:56-03:00",
+  "audio": "audio/2026-12-30.mp3",
+  "audio_duracao": "2:50"
 }

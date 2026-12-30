@@ -1,0 +1,49 @@
+{
+  "data": "2026-12-30",
+  "data_extenso": "Quarta-feira, 30 de dezembro de 2026",
+  "tempo": "Tempo do Natal – Oitava do Natal",
+  "ano": "Ano B",
+  "celebracao": "6º dia da Oitava do Natal",
+  "grau": "Féria",
+  "cor": "branco",
+  "leituras": [
+    {
+      "tipo": "1ª Leitura",
+      "ref": "1Jo 2,12-17",
+      "resumo": "João se dirige a filhos, jovens e pais na fé: seus pecados foram perdoados e venceram o maligno. Pede que não amem o mundo da cobiça e da ostentação, que passa; quem faz a vontade de Deus permanece para sempre."
+    },
+    {
+      "tipo": "Salmo responsorial",
+      "ref": "Sl 95(96),7-8a.8b-9.10",
+      "resumo": "Todos os povos são chamados a dar glória ao Senhor e a reconhecer que Ele governa o mundo com justiça."
+    },
+    {
+      "tipo": "Evangelho",
+      "ref": "Lc 2,36-40",
+      "resumo": "A profetisa Ana, viúva idosa que servia a Deus no Templo com jejuns e orações, louva a Deus e fala do Menino a todos que esperavam a libertação. De volta a Nazaré, Jesus cresce \"cheio de sabedoria; e a graça de Deus estava com ele\"."
+    }
+  ],
+  "dsi": [
+    "São João adverte contra a cobiça e o orgulho das riquezas, que passam. A Igreja ensina a destinação universal dos bens: a criação foi dada a todos, e a propriedade deve servir ao bem comum, não à ostentação de poucos. Na Laudato Si', Francisco propõe um estilo de vida sóbrio, livre do consumismo, atento à casa comum e aos pobres.",
+    "Ana, viúva e idosa, aparentemente sem importância, é quem anuncia o Salvador: sinal da dignidade inalienável de cada pessoa humana, em qualquer idade. A Fratelli Tutti denuncia a cultura do descarte que afasta os idosos. E a família de Nazaré, onde Jesus cresce, recorda que a família é a primeira escola de fé, de trabalho e de convivência social, como ensina o Compêndio da Doutrina Social da Igreja."
+  ],
+  "viver": "Visite ou telefone hoje para uma pessoa idosa da família ou da vizinhança e escute-a com calma. Antes das compras e festas de fim de ano, pergunte-se o que é realmente necessário e partilhe algo com quem precisa. No trabalho e no serviço público, atenda com especial paciência quem chega com mais idade ou mais dificuldade.",
+  "fontes": [
+    {
+      "nome": "Nossa Sagrada Família – Liturgia Diária (30/12/2026)",
+      "url": "https://nossasagradafamilia.com.br/2026/12/30/liturgia-diaria-30-12-2026/"
+    },
+    {
+      "nome": "Vatican News – Palavra do Dia (30/12/2026)",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/30.html"
+    },
+    {
+      "nome": "Liturgia Diária CNBB",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br/"
+    }
+  ],
+  "aviso": "",
+  "gerado_em": "2026-12-30T04:48:56-03:00",
+  "audio": "audio/2026-12-30.mp3",
+  "audio_duracao": "2:50"
+}

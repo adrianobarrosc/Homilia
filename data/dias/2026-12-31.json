@@ -1,0 +1,53 @@
+{
+  "data": "2026-12-31",
+  "data_extenso": "Quinta-feira, 31 de dezembro de 2026",
+  "tempo": "Tempo do Natal – Oitava do Natal",
+  "ano": "Ano B",
+  "celebracao": "7º dia da Oitava do Natal (memória de São Silvestre I, papa)",
+  "grau": "Féria",
+  "cor": "branco",
+  "leituras": [
+    {
+      "tipo": "1ª Leitura",
+      "ref": "1Jo 2,18-21",
+      "resumo": "João anuncia que chegou a última hora: surgiram anticristos, que saíram da comunidade e negam que Jesus é o Cristo. Mas os fiéis receberam a unção do Santo, conhecem a verdade e sabem que nenhuma mentira procede dela."
+    },
+    {
+      "tipo": "Salmo responsorial",
+      "ref": "Sl 95(96),1-2.11-12.13",
+      "resumo": "Céus, terra, mar e campos se alegram diante do Senhor que vem governar o mundo com justiça e fidelidade."
+    },
+    {
+      "tipo": "Evangelho",
+      "ref": "Jo 1,1-18",
+      "resumo": "No princípio era a Palavra, por quem tudo foi feito; nela estão a vida e a luz que as trevas não venceram. A Palavra se fez carne e habitou entre nós, \"cheia de graça e de verdade\", e dá a quem a acolhe o poder de ser filho de Deus."
+    }
+  ],
+  "dsi": [
+    "A encarnação do Verbo é o fundamento mais profundo da dignidade da pessoa humana: se Deus assumiu a nossa carne, nenhuma vida é descartável. A Gaudium et Spes ensina que Cristo, revelando o mistério do Pai, manifesta plenamente o homem ao próprio homem. Por isso o Compêndio da Doutrina Social da Igreja apresenta cada pessoa, sobretudo a mais pobre e frágil, como imagem de Deus a ser acolhida e servida.",
+    "São João insiste na verdade, contra a mentira que divide a comunidade. Na Caritas in Veritate, Bento XVI recorda que a caridade sem verdade cai no sentimentalismo e que a vida social e econômica precisa de confiança, honestidade e transparência. Não há bem comum construído sobre a mentira."
+  ],
+  "viver": "Neste último dia do ano, faça um exame sereno: agradeça a Deus pelas graças recebidas e peça perdão pelas falhas. Em família, reserve um momento de gratidão antes da ceia de Ano Novo e lembre-se de quem está sozinho. No trabalho e no serviço público, encerre o ano com honestidade: preste contas, cumpra o que ficou pendente e recuse até as pequenas mentiras.",
+  "fontes": [
+    {
+      "nome": "Cantemos a Missa – Liturgia Diária (31/12/2026)",
+      "url": "https://www.cantemosamissa.com/liturgia_diaria_cantemosamissa.php?data=2026-12-31"
+    },
+    {
+      "nome": "Biblioteca Católica – Liturgia Diária (31/12/2026)",
+      "url": "https://bibliotecacatolica.com.br/capela/liturgiadiaria/2026-12-31"
+    },
+    {
+      "nome": "CNBB – Liturgia das Horas (31/12/2026)",
+      "url": "https://www.cnbb.org.br/hour-liturgies/31-de-dezembro-de-2026/"
+    },
+    {
+      "nome": "Liturgia Diária CNBB",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br/"
+    }
+  ],
+  "aviso": "",
+  "gerado_em": "2026-12-31T01:55:00-03:00",
+  "audio": "audio/2026-12-31.mp3",
+  "audio_duracao": "2:37"
+}

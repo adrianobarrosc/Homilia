@@ -1,41 +1,45 @@
 {
-  "data": "2026-12-30",
-  "data_extenso": "Quarta-feira, 30 de dezembro de 2026",
+  "data": "2026-12-31",
+  "data_extenso": "Quinta-feira, 31 de dezembro de 2026",
   "tempo": "Tempo do Natal – Oitava do Natal",
   "ano": "Ano B",
-  "celebracao": "6º dia da Oitava do Natal",
+  "celebracao": "7º dia da Oitava do Natal (memória de São Silvestre I, papa)",
   "grau": "Féria",
   "cor": "branco",
   "leituras": [
     {
       "tipo": "1ª Leitura",
-      "ref": "1Jo 2,12-17",
-      "resumo": "João se dirige a filhos, jovens e pais na fé: seus pecados foram perdoados e venceram o maligno. Pede que não amem o mundo da cobiça e da ostentação, que passa; quem faz a vontade de Deus permanece para sempre."
+      "ref": "1Jo 2,18-21",
+      "resumo": "João anuncia que chegou a última hora: surgiram anticristos, que saíram da comunidade e negam que Jesus é o Cristo. Mas os fiéis receberam a unção do Santo, conhecem a verdade e sabem que nenhuma mentira procede dela."
     },
     {
       "tipo": "Salmo responsorial",
-      "ref": "Sl 95(96),7-8a.8b-9.10",
-      "resumo": "Todos os povos são chamados a dar glória ao Senhor e a reconhecer que Ele governa o mundo com justiça."
+      "ref": "Sl 95(96),1-2.11-12.13",
+      "resumo": "Céus, terra, mar e campos se alegram diante do Senhor que vem governar o mundo com justiça e fidelidade."
     },
     {
       "tipo": "Evangelho",
-      "ref": "Lc 2,36-40",
-      "resumo": "A profetisa Ana, viúva idosa que servia a Deus no Templo com jejuns e orações, louva a Deus e fala do Menino a todos que esperavam a libertação. De volta a Nazaré, Jesus cresce \"cheio de sabedoria; e a graça de Deus estava com ele\"."
+      "ref": "Jo 1,1-18",
+      "resumo": "No princípio era a Palavra, por quem tudo foi feito; nela estão a vida e a luz que as trevas não venceram. A Palavra se fez carne e habitou entre nós, \"cheia de graça e de verdade\", e dá a quem a acolhe o poder de ser filho de Deus."
     }
   ],
   "dsi": [
-    "São João adverte contra a cobiça e o orgulho das riquezas, que passam. A Igreja ensina a destinação universal dos bens: a criação foi dada a todos, e a propriedade deve servir ao bem comum, não à ostentação de poucos. Na Laudato Si', Francisco propõe um estilo de vida sóbrio, livre do consumismo, atento à casa comum e aos pobres.",
-    "Ana, viúva e idosa, aparentemente sem importância, é quem anuncia o Salvador: sinal da dignidade inalienável de cada pessoa humana, em qualquer idade. A Fratelli Tutti denuncia a cultura do descarte que afasta os idosos. E a família de Nazaré, onde Jesus cresce, recorda que a família é a primeira escola de fé, de trabalho e de convivência social, como ensina o Compêndio da Doutrina Social da Igreja."
+    "A encarnação do Verbo é o fundamento mais profundo da dignidade da pessoa humana: se Deus assumiu a nossa carne, nenhuma vida é descartável. A Gaudium et Spes ensina que Cristo, revelando o mistério do Pai, manifesta plenamente o homem ao próprio homem. Por isso o Compêndio da Doutrina Social da Igreja apresenta cada pessoa, sobretudo a mais pobre e frágil, como imagem de Deus a ser acolhida e servida.",
+    "São João insiste na verdade, contra a mentira que divide a comunidade. Na Caritas in Veritate, Bento XVI recorda que a caridade sem verdade cai no sentimentalismo e que a vida social e econômica precisa de confiança, honestidade e transparência. Não há bem comum construído sobre a mentira."
   ],
-  "viver": "Visite ou telefone hoje para uma pessoa idosa da família ou da vizinhança e escute-a com calma. Antes das compras e festas de fim de ano, pergunte-se o que é realmente necessário e partilhe algo com quem precisa. No trabalho e no serviço público, atenda com especial paciência quem chega com mais idade ou mais dificuldade.",
+  "viver": "Neste último dia do ano, faça um exame sereno: agradeça a Deus pelas graças recebidas e peça perdão pelas falhas. Em família, reserve um momento de gratidão antes da ceia de Ano Novo e lembre-se de quem está sozinho. No trabalho e no serviço público, encerre o ano com honestidade: preste contas, cumpra o que ficou pendente e recuse até as pequenas mentiras.",
   "fontes": [
     {
-      "nome": "Nossa Sagrada Família – Liturgia Diária (30/12/2026)",
-      "url": "https://nossasagradafamilia.com.br/2026/12/30/liturgia-diaria-30-12-2026/"
+      "nome": "Cantemos a Missa – Liturgia Diária (31/12/2026)",
+      "url": "https://www.cantemosamissa.com/liturgia_diaria_cantemosamissa.php?data=2026-12-31"
     },
     {
-      "nome": "Vatican News – Palavra do Dia (30/12/2026)",
-      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2026/12/30.html"
+      "nome": "Biblioteca Católica – Liturgia Diária (31/12/2026)",
+      "url": "https://bibliotecacatolica.com.br/capela/liturgiadiaria/2026-12-31"
+    },
+    {
+      "nome": "CNBB – Liturgia das Horas (31/12/2026)",
+      "url": "https://www.cnbb.org.br/hour-liturgies/31-de-dezembro-de-2026/"
     },
     {
       "nome": "Liturgia Diária CNBB",
@@ -43,7 +47,7 @@
     }
   ],
   "aviso": "",
-  "gerado_em": "2026-12-30T04:48:56-03:00",
-  "audio": "audio/2026-12-30.mp3",
-  "audio_duracao": "2:50"
+  "gerado_em": "2026-12-31T01:55:00-03:00",
+  "audio": "audio/2026-12-31.mp3",
+  "audio_duracao": "2:37"
 }

@@ -1,45 +1,50 @@
 {
-  "data": "2026-12-31",
-  "data_extenso": "Quinta-feira, 31 de dezembro de 2026",
+  "data": "2027-01-01",
+  "data_extenso": "Sexta-feira, 1º de janeiro de 2027",
   "tempo": "Tempo do Natal – Oitava do Natal",
   "ano": "Ano B",
-  "celebracao": "7º dia da Oitava do Natal (memória de São Silvestre I, papa)",
-  "grau": "Féria",
+  "celebracao": "Santa Maria, Mãe de Deus (Oitava do Natal; Dia Mundial da Paz)",
+  "grau": "Solenidade",
   "cor": "branco",
   "leituras": [
     {
       "tipo": "1ª Leitura",
-      "ref": "1Jo 2,18-21",
-      "resumo": "João anuncia que chegou a última hora: surgiram anticristos, que saíram da comunidade e negam que Jesus é o Cristo. Mas os fiéis receberam a unção do Santo, conhecem a verdade e sabem que nenhuma mentira procede dela."
+      "ref": "Nm 6,22-27",
+      "resumo": "Deus ensina a Moisés a bênção que Aarão e seus filhos devem dar ao povo: que o Senhor o guarde, faça brilhar sobre ele a sua face e lhe conceda a paz. Assim o nome de Deus é posto sobre o seu povo."
     },
     {
       "tipo": "Salmo responsorial",
-      "ref": "Sl 95(96),1-2.11-12.13",
-      "resumo": "Céus, terra, mar e campos se alegram diante do Senhor que vem governar o mundo com justiça e fidelidade."
+      "ref": "Sl 66(67),2-3.5.6.8",
+      "resumo": "Pedimos que Deus tenha piedade de nós e nos abençoe, para que todas as nações conheçam seus caminhos e se alegrem com seu governo justo."
+    },
+    {
+      "tipo": "2ª Leitura",
+      "ref": "Gl 4,4-7",
+      "resumo": "Na plenitude dos tempos, Deus enviou seu Filho, nascido de mulher, para nos resgatar e nos fazer filhos adotivos. O Espírito em nós clama \"Abbá, Pai\": já não somos escravos, mas filhos e herdeiros."
     },
     {
       "tipo": "Evangelho",
-      "ref": "Jo 1,1-18",
-      "resumo": "No princípio era a Palavra, por quem tudo foi feito; nela estão a vida e a luz que as trevas não venceram. A Palavra se fez carne e habitou entre nós, \"cheia de graça e de verdade\", e dá a quem a acolhe o poder de ser filho de Deus."
+      "ref": "Lc 2,16-21",
+      "resumo": "Os pastores encontram Maria, José e o Menino e contam o que ouviram dos anjos. Maria \"guardava todos estes fatos e meditava sobre eles em seu coração\". No oitavo dia, o Menino recebe o nome de Jesus."
     }
   ],
   "dsi": [
-    "A encarnação do Verbo é o fundamento mais profundo da dignidade da pessoa humana: se Deus assumiu a nossa carne, nenhuma vida é descartável. A Gaudium et Spes ensina que Cristo, revelando o mistério do Pai, manifesta plenamente o homem ao próprio homem. Por isso o Compêndio da Doutrina Social da Igreja apresenta cada pessoa, sobretudo a mais pobre e frágil, como imagem de Deus a ser acolhida e servida.",
-    "São João insiste na verdade, contra a mentira que divide a comunidade. Na Caritas in Veritate, Bento XVI recorda que a caridade sem verdade cai no sentimentalismo e que a vida social e econômica precisa de confiança, honestidade e transparência. Não há bem comum construído sobre a mentira."
+    "A bênção de Números culmina no dom da paz, e a Igreja dedica este dia à paz no mundo. Para a Doutrina Social da Igreja, a paz não é mera ausência de guerra: a Gaudium et Spes a apresenta como obra da justiça e fruto do amor, e a Fratelli Tutti lembra que ela se constrói também de forma artesanal, no cotidiano, pelo diálogo, pelo perdão e pelo encontro. Começar o ano pedindo a bênção é comprometer-se a ser instrumento dessa paz.",
+    "São Paulo anuncia que, pelo Filho nascido de mulher, todos nos tornamos filhos de Deus e, portanto, irmãos. Aqui se enraízam a dignidade da pessoa humana e o princípio da solidariedade, que o Compêndio da Doutrina Social da Igreja apresenta como virtude que nos faz responsáveis uns pelos outros. O Deus que entra na história por uma família simples e é anunciado primeiro a pastores nos recorda a opção preferencial pelos pobres."
   ],
-  "viver": "Neste último dia do ano, faça um exame sereno: agradeça a Deus pelas graças recebidas e peça perdão pelas falhas. Em família, reserve um momento de gratidão antes da ceia de Ano Novo e lembre-se de quem está sozinho. No trabalho e no serviço público, encerre o ano com honestidade: preste contas, cumpra o que ficou pendente e recuse até as pequenas mentiras.",
+  "viver": "Comece o ano como Maria: reserve alguns minutos de silêncio para meditar e entregar a Deus seus planos. Em família, abençoe quem você ama, com palavras e gestos, e reconcilie-se com quem estiver distante. No trabalho e no serviço público, assuma um propósito concreto de paz para 2027: tratar cada pessoa com respeito, ouvir antes de decidir e servir com justiça, sobretudo a quem mais precisa.",
   "fontes": [
     {
-      "nome": "Cantemos a Missa – Liturgia Diária (31/12/2026)",
-      "url": "https://www.cantemosamissa.com/liturgia_diaria_cantemosamissa.php?data=2026-12-31"
+      "nome": "Biblioteca Católica – Liturgia Diária (01/01/2027)",
+      "url": "https://bibliotecacatolica.com.br/capela/liturgiadiaria/2027-01-01"
     },
     {
-      "nome": "Biblioteca Católica – Liturgia Diária (31/12/2026)",
-      "url": "https://bibliotecacatolica.com.br/capela/liturgiadiaria/2026-12-31"
+      "nome": "Nossa Sagrada Família – Liturgia Diária (01/01/2027)",
+      "url": "https://nossasagradafamilia.com.br/2027/01/01/liturgia-diaria-01-01-2027/"
     },
     {
-      "nome": "CNBB – Liturgia das Horas (31/12/2026)",
-      "url": "https://www.cnbb.org.br/hour-liturgies/31-de-dezembro-de-2026/"
+      "nome": "CNBB – Liturgia das Horas (01/01/2027)",
+      "url": "https://www.cnbb.org.br/hour-liturgies/01-de-janeiro-de-2027/"
     },
     {
       "nome": "Liturgia Diária CNBB",
@@ -47,7 +52,7 @@
     }
   ],
   "aviso": "",
-  "gerado_em": "2026-12-31T01:55:00-03:00",
-  "audio": "audio/2026-12-31.mp3",
-  "audio_duracao": "2:37"
+  "gerado_em": "2027-01-01T04:55:00-03:00",
+  "audio": "audio/2027-01-01.mp3",
+  "audio_duracao": "2:59"
 }

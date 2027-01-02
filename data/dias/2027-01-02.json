@@ -1,0 +1,49 @@
+{
+  "data": "2027-01-02",
+  "data_extenso": "Sábado, 2 de janeiro de 2027",
+  "tempo": "Tempo do Natal (antes da Epifania)",
+  "ano": "Ano B (ano ímpar)",
+  "celebracao": "São Basílio Magno e São Gregório Nazianzeno, bispos e doutores da Igreja",
+  "grau": "Memória",
+  "cor": "branco",
+  "leituras": [
+    {
+      "tipo": "1ª Leitura",
+      "ref": "1Jo 2,22-28",
+      "resumo": "João adverte contra quem nega que Jesus é o Cristo e exorta os fiéis a permanecerem no que ouviram desde o início. Quem permanece no Filho e no Pai terá confiança quando o Senhor vier."
+    },
+    {
+      "tipo": "Salmo responsorial",
+      "ref": "Sl 97(98),1.2-3ab.3cd-4",
+      "resumo": "Os confins da terra contemplaram a salvação do nosso Deus: ele revelou a todos os povos sua justiça e seu amor fiel. Por isso toda a terra é chamada a aclamá-lo com alegria."
+    },
+    {
+      "tipo": "Evangelho",
+      "ref": "Jo 1,19-28",
+      "resumo": "Interrogado por sacerdotes e levitas, João Batista declara com humildade que não é o Messias, nem Elias, nem o Profeta, mas a voz que clama no deserto. E aponta para Jesus: \"No meio de vós está aquele que vós não conheceis.\""
+    }
+  ],
+  "dsi": [
+    "João Batista não ocupa o lugar que não é seu: usa a própria voz para apontar para o Outro. Aí está uma lição para toda forma de autoridade. A Doutrina Social da Igreja ensina que o poder, na família, na empresa ou no Estado, só se justifica como serviço ao bem comum e à dignidade de cada pessoa, nunca como promoção de si mesmo. Reconhecer Cristo \"no meio de nós\" é também reconhecê-lo em quem passa despercebido.",
+    "Os santos de hoje tornam isso concreto. São Basílio organizou em Cesareia uma verdadeira rede de acolhida para pobres, doentes e viajantes, e pregava com vigor que os bens da terra foram dados por Deus a todos, de modo que o supérfluo retido pertence a quem tem necessidade. É a raiz do que o Compêndio da Doutrina Social da Igreja chama de destinação universal dos bens e opção preferencial pelos pobres. E a amizade fiel entre Basílio e Gregório recorda a fraternidade e a solidariedade que a Fratelli Tutti propõe como caminho para a vida social."
+  ],
+  "viver": "Pergunte-se onde Cristo está no meio de você sem ser reconhecido: num familiar cansado, num colega esquecido, no cidadão que procura um serviço público. Faça sua parte com humildade, sem buscar aplauso, como João Batista. Cultive uma amizade que aproxime você de Deus. E, neste início de ano, escolha partilhar algo concreto com quem precisa: tempo, atenção ou bens.",
+  "fontes": [
+    {
+      "nome": "Nossa Sagrada Família – Liturgia Diária (02/01/2027)",
+      "url": "https://nossasagradafamilia.com.br/2027/01/02/liturgia-diaria-02-01-2027/"
+    },
+    {
+      "nome": "Vatican News – Palavra do Dia (02/01/2027)",
+      "url": "https://www.vaticannews.va/pt/palavra-do-dia/2027/01/02.html"
+    },
+    {
+      "nome": "Liturgia Diária CNBB",
+      "url": "https://liturgiadiaria.edicoescnbb.com.br/"
+    }
+  ],
+  "aviso": "",
+  "gerado_em": "2027-01-02T02:05:00-03:00",
+  "audio": "audio/2027-01-02.mp3",
+  "audio_duracao": "3:00"
+}
